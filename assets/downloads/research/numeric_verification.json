@@ -1,0 +1,269 @@
+{
+  "checks": [
+    {
+      "name": "main_unique",
+      "passed": true,
+      "actual": 1179,
+      "expected": 1179
+    },
+    {
+      "name": "coverage_categories",
+      "passed": true,
+      "actual": {
+        "full": 914,
+        "absent": 178,
+        "conn": 87
+      },
+      "expected": {
+        "full": 914,
+        "conn": 87,
+        "absent": 178
+      }
+    },
+    {
+      "name": "traceable_unique",
+      "passed": true,
+      "actual": 658,
+      "expected": 658
+    },
+    {
+      "name": "quant_by_coverage",
+      "passed": true,
+      "actual": [
+        538,
+        41,
+        79
+      ],
+      "expected": [
+        538,
+        41,
+        79
+      ]
+    },
+    {
+      "name": "property_window_old_scope",
+      "passed": true,
+      "actual": [
+        180,
+        50,
+        31
+      ],
+      "expected": [
+        180,
+        50,
+        31
+      ]
+    },
+    {
+      "name": "joint31_common",
+      "passed": true,
+      "actual": 10768,
+      "expected": 10768
+    },
+    {
+      "name": "372_AUC_max_error_below_1e-10",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "bootstrap_rows_DrugCentral",
+      "passed": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "name": "bootstrap_rows_Deep-sea",
+      "passed": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "name": "bootstrap_summary_max_error_below_1e-10",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "spectrum_max_error_below_1e-10",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "calibration_numeric_all_rows",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "73_calibrated_pairs",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "AqSolDB_conversion_Dermacozine C",
+      "passed": true,
+      "actual": 27.863713758257468,
+      "expected": 27.863713758257468
+    },
+    {
+      "name": "AqSolDB_conversion_Dermacozine F",
+      "passed": true,
+      "actual": 11.607844991513728,
+      "expected": 11.607844991513728
+    },
+    {
+      "name": "AqSolDB_conversion_Dermacozine G",
+      "passed": true,
+      "actual": 23.307892157485387,
+      "expected": 23.307892157485387
+    },
+    {
+      "name": "AqSolDB_conversion_clofazimine",
+      "passed": true,
+      "actual": 2.119922576601023,
+      "expected": 2.119922576601023
+    },
+    {
+      "name": "S_T_fingerprint",
+      "passed": true,
+      "actual": [
+        1.0,
+        0.818
+      ],
+      "expected": [
+        1.0,
+        0.818
+      ]
+    },
+    {
+      "name": "dermacozine_mass_conversion_B",
+      "passed": true,
+      "actual": 85.0,
+      "expected": 85.0
+    },
+    {
+      "name": "dermacozine_mass_conversion_C",
+      "passed": true,
+      "actual": 69.7,
+      "expected": 69.7
+    },
+    {
+      "name": "dermacozine_mass_conversion_E",
+      "passed": true,
+      "actual": 57.5,
+      "expected": 57.5
+    }
+  ],
+  "all_passed": true,
+  "details": {
+    "windows": [
+      {
+        "lower": 0.2,
+        "upper": 0.8,
+        "window": 386,
+        "unmatched": 73,
+        "unmatched_measured": 40
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.75,
+        "window": 180,
+        "unmatched": 50,
+        "unmatched_measured": 31
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.7,
+        "window": 105,
+        "unmatched": 29,
+        "unmatched_measured": 19
+      }
+    ],
+    "spectra": [
+      {
+        "query": "Deep-sea",
+        "reference": "DrugCentral",
+        "first_fraction": 0.42213178747602415,
+        "components_to_90pct": 13,
+        "effective_dimension": 4.84515381298466
+      },
+      {
+        "query": "DrugCentral",
+        "reference": "Deep-sea",
+        "first_fraction": 0.4584754097263052,
+        "components_to_90pct": 11,
+        "effective_dimension": 4.123971941863085
+      }
+    ],
+    "pair_counts": {
+      "ECFP4": 50,
+      "FCFP4": 53,
+      "both": 30,
+      "union": 73
+    },
+    "solubility": [
+      {
+        "name": "Dermacozine C",
+        "key": "SSAJHBRDLPTZLZ-UHFFFAOYSA-N",
+        "endpoint": "Solubility_AqSolDB",
+        "log10_mol_L": -4.554961,
+        "predicted_uM": 27.863713758257468
+      },
+      {
+        "name": "Dermacozine F",
+        "key": "KRBONJPXVIBADG-UHFFFAOYSA-N",
+        "endpoint": "Solubility_AqSolDB",
+        "log10_mol_L": -4.9352484,
+        "predicted_uM": 11.607844991513728
+      },
+      {
+        "name": "Dermacozine G",
+        "key": "UQZZYXZLIDTNNP-UHFFFAOYSA-N",
+        "endpoint": "Solubility_AqSolDB",
+        "log10_mol_L": -4.632497,
+        "predicted_uM": 23.307892157485387
+      },
+      {
+        "name": "clofazimine",
+        "key": "WDQPAMHFFCXSNU-BGABXYSRSA-N",
+        "endpoint": "Solubility_AqSolDB",
+        "log10_mol_L": -5.67368,
+        "predicted_uM": 2.119922576601023
+      }
+    ],
+    "st_similarity": [
+      1.0,
+      0.8181818181818182
+    ],
+    "dermacozine_mass_conversion": [
+      {
+        "name": "Dermacozine B",
+        "reported_IC50_uM": 220,
+        "MW_g_mol": 386.4110000000001,
+        "converted_ug_mL": 85.01042000000002,
+        "stated_test_max_ug_mL": 50,
+        "above_stated_max": true
+      },
+      {
+        "name": "Dermacozine C",
+        "reported_IC50_uM": 180,
+        "MW_g_mol": 387.39500000000015,
+        "converted_ug_mL": 69.73110000000003,
+        "stated_test_max_ug_mL": 50,
+        "above_stated_max": true
+      },
+      {
+        "name": "Dermacozine E",
+        "reported_IC50_uM": 145,
+        "MW_g_mol": 396.40600000000006,
+        "converted_ug_mL": 57.47887000000001,
+        "stated_test_max_ug_mL": 50,
+        "above_stated_max": true
+      }
+    ]
+  },
+  "scope": "Independent result consistency checks, not full raw-source or molecular-identity verification."
+}

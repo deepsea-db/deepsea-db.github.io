@@ -26,7 +26,7 @@ amycolachromone-f.html,Amycolachromone F,1-Compounds/amycolachromone-f.html,src-
 anthracimycin-b.html,Anthracimycin B,1-Compounds/anthracimycin-b.html,src-7bac72ce2e997095ba241afe
 anthracimycin.html,Anthracimycin,1-Compounds/anthracimycin.html,src-7bac72ce2e997095ba241afe
 bafilomycin-a2.html,Bafilomycin A2,1-Compounds/bafilomycin-a2.html,src-5d6d6a81f6a82ad5f912e6ac
-bafilomycin-d.html,Bafilomycin D,1-Compounds/bafilomycin-d.html,src-83c703b45e6f86a8d8f57abd
+bafilomycin-d.html,Bafilomycin D,1-Compounds/bafilomycin-d.html,src-5d6d6a81f6a82ad5f912e6ac | src-83c703b45e6f86a8d8f57abd
 berninamycin-j.html,Berninamycin J,1-Compounds/berninamycin-j.html,src-c12940b0113ee81dd6919d94
 caboxamycin.html,Caboxamycin,1-Compounds/caboxamycin.html,src-7d5941fb1bbd7243ebcf6ae2
 chaetoquadrin-d.html,Chaetoquadrin D,1-Compounds/chaetoquadrin-d.html,src-74529029adb1308cdd455d07
@@ -49,9 +49,9 @@ dermacozine-d.html,Dermacozine D,1-Compounds/dermacozine-d.html,src-d83a3432d212
 dermacozine-e.html,Dermacozine E,1-Compounds/dermacozine-e.html,src-d83a3432d212e95813e304f0
 dermacozine-f.html,Dermacozine F,1-Compounds/dermacozine-f.html,src-d83a3432d212e95813e304f0
 dermacozine-g.html,Dermacozine G,1-Compounds/dermacozine-g.html,src-d83a3432d212e95813e304f0
-dermacozine-h.html,Dermacozine H,1-Compounds/dermacozine-h.html,src-d83a3432d212e95813e304f0
-dermacozine-i.html,Dermacozine I,1-Compounds/dermacozine-i.html,src-d83a3432d212e95813e304f0
-dermacozine-j.html,Dermacozine J,1-Compounds/dermacozine-j.html,src-d83a3432d212e95813e304f0
+dermacozine-h.html,Dermacozine H,1-Compounds/dermacozine-h.html,src-08b50ab3e556bb27ca35d1b0
+dermacozine-i.html,Dermacozine I,1-Compounds/dermacozine-i.html,src-08b50ab3e556bb27ca35d1b0
+dermacozine-j.html,Dermacozine J,1-Compounds/dermacozine-j.html,src-08b50ab3e556bb27ca35d1b0
 dermacozine-m.html,Dermacozine M,1-Compounds/dermacozine-m.html,src-a90a769cb919c0ec8172badb
 desotamide-a.html,Desotamide A,1-Compounds/desotamide-a.html,src-ca5f75d350352fbffd81850c
 desotamide-b.html,Desotamide B,1-Compounds/desotamide-b.html,src-ca5f75d350352fbffd81850c
@@ -71,10 +71,9 @@ filipin-xiv.html,Filipin XIV,1-Compounds/filipin-xiv.html,src-be0daba875af4be691
 georgenione-a.html,Georgenione A,1-Compounds/georgenione-a.html,src-33cab29930cd1e074f062d62
 ilamycin-a.html,Ilamycin A,1-Compounds/ilamycin-a.html,src-f31ea34e4427c9883a214ad7
 indole-3-acetic-acid-methyl-ester.html,Indole-3-acetic acid methyl ester,1-Compounds/indole-3-acetic-acid-methyl-ester.html,src-611247ab1976cad7a2f1d056
-kosinostatin.html,Kosinostatin,1-Compounds/kosinostatin.html,src-428ad4060447af83a6a7dbe7 | src-bd6564159772f0c3cc427b28
+kosinostatin.html,Kosinostatin,1-Compounds/kosinostatin.html,src-bd6564159772f0c3cc427b28
 lobophorin-f.html,Lobophorin F,1-Compounds/lobophorin-f.html,src-59735ce15511a5cd85f912f7
 lynamicin-a.html,Lynamicin A,1-Compounds/lynamicin-a.html,src-75482d35a1205cee388f4adb
-maclafungin.html,Maclafungin,1-Compounds/maclafungin.html,src-a87f2cf4213c796e30a49d12 | src-eb5f1c73af5f7605a3270c8e
 marfuraquinocin-a.html,Marfuraquinocin A,1-Compounds/marfuraquinocin-a.html,src-bb0a5945cc1282f80e022e92
 marthiapeptide-a.html,Marthiapeptide A,1-Compounds/marthiapeptide-a.html,src-f7919cc25b77196ed18e2e5d
 microindolinone-a.html,Microindolinone A,1-Compounds/microindolinone-a.html,src-2713b532e56146ca73ab4443
@@ -90,7 +89,7 @@ nocapyrone-h.html,Nocapyrone H,1-Compounds/nocapyrone-h.html,src-0497cca189aa7e3
 nocapyrone-i.html,Nocapyrone I,1-Compounds/nocapyrone-i.html,src-0497cca189aa7e3f5c8015a3
 nocapyrone-n.html,Nocapyrone N,1-Compounds/nocapyrone-n.html,src-0497cca189aa7e3f5c8015a3
 nyuzenamide-a.html,Nyuzenamide A,1-Compounds/nyuzenamide-a.html,src-38661886c4b7e3b31465ce46
-piericidin-a1.html,Piericidin A1,1-Compounds/piericidin-a1.html,src-2cee61f01bf20a8e71ba4c88
+piericidin-a1.html,Piericidin A1,1-Compounds/piericidin-a1.html,src-2cee61f01bf20a8e71ba4c88 | src-a91552cc823640f15e7245ec
 pseudonocardian-a.html,Pseudonocardian A,1-Compounds/pseudonocardian-a.html,src-6ba1b842869d6e7971039c71
 pseudonocardian-b.html,Pseudonocardian B,1-Compounds/pseudonocardian-b.html,src-6ba1b842869d6e7971039c71
 pseudonocardian-c.html,Pseudonocardian C,1-Compounds/pseudonocardian-c.html,src-6ba1b842869d6e7971039c71

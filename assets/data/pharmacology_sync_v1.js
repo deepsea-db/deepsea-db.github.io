@@ -1,1 +1,1 @@
-window.PHARMACOLOGY_SYNC = {"status":"ready","generation_id":"15f46eca267e2e9a8555a85b70b65cb2b66f083d8fd9ed787b1af752314ed19a","evidence_rows":5056,"paired_rows":5056,"as_of":"2026-11-25","version":"1.1.1"};
+window.PHARMACOLOGY_SYNC = {"status":"ready","generation_id":"f1c0e3a2c3578d9dc89bb6d126ce60d38a98e3a84e5790b36d50131a2b72f9a6","evidence_rows":5349,"paired_rows":5349,"as_of":"2026-12-01","version":"1.1.1"};

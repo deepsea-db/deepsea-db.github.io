@@ -34,7 +34,7 @@ aspermutarubrol.html,aspermutarubrol,depth_qualified_deep_sea_subset,supported_m
 aspermytin-a.html,Aspermytin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 aspyrone.html,Aspyrone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 bafilomycin-a2.html,Bafilomycin A2,depth_qualified_deep_sea_subset,supported_marine_source,Hadal
-bafilomycin-d.html,Bafilomycin D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+bafilomycin-d.html,Bafilomycin D,depth_qualified_deep_sea_subset,supported_marine_source,Hadal
 bathymodiolamide-a.html,Bathymodiolamide A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 bathymodiolamide-b.html,Bathymodiolamide B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 batzelline-a.html,Batzelline A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
@@ -44,7 +44,6 @@ bisorbicillchaetone-a.html,Bisorbicillchaetone A,depth_qualified_deep_sea_subset
 bisorbicillchaetone-b.html,Bisorbicillchaetone B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 bisorbicillchaetone-c.html,Bisorbicillchaetone C,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 bisucaberin-b.html,Bisucaberin B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-brasilane-b.html,Brasilane B,scope_pending,scope_pending,Unknown
 brefeldin-a.html,Brefeldin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 brevione-f.html,Brevione F,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 brevione-g.html,Brevione G,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -128,7 +127,6 @@ engyodontiumone-j.html,Engyodontiumone J,depth_qualified_deep_sea_subset,support
 epi-aszonalenin-a.html,Epi-aszonalenin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 epicoccin-e.html,Epicoccin E,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 epicoccin-g.html,Epicoccin G,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-epicoccin-o.html,Epicoccin O,scope_pending,scope_pending,Unknown
 epinardin-d.html,Epinardin D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 eutypellazine-a.html,Eutypellazine A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 eutypellazine-b.html,Eutypellazine B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -199,8 +197,7 @@ lithocarpinol-a.html,Lithocarpinol A,depth_qualified_deep_sea_subset,supported_m
 lobophorin-f.html,Lobophorin F,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 longidiacid-a.html,Longidiacid A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 lynamicin-a.html,Lynamicin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-maclafungin.html,Maclafungin,scope_pending,scope_pending,Unknown
-makaluvamine-a.html,Makaluvamine A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+makaluvamine-a.html,Makaluvamine A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 makaluvamine-f.html,MAKALUVAMINE F,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 makaluvamine-g.html,MAKALUVAMINE G,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 makaluvamine-h.html,MAKALUVAMINE H,related_marine_or_RCDB_extension,supported_marine_source,Shallow
@@ -210,7 +207,7 @@ makaluvamine-n.html,MAKALUVAMINE N,related_marine_or_RCDB_extension,supported_ma
 makaluvamine-p.html,MAKALUVAMINE P,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 manoalide.html,Manoalide,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 marfuraquinocin-a.html,Marfuraquinocin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-marthiapeptide-a.html,Marthiapeptide A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+marthiapeptide-a.html,Marthiapeptide A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 meleagrin.html,Meleagrin,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 meridine.html,Meridine,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 methyl-2s-hydroxy-3-methylbutanoyl-l-leucinate.html,Methyl (2S)-hydroxy-3-methylbutanoyl-L-leucinate,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -267,7 +264,7 @@ pestalotiopen-a.html,Pestalotiopen A,related_marine_or_RCDB_extension,supported_
 pestalotiopen-b.html,Pestalotiopen B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 photeroid-a.html,Photeroid A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 photeroid-b.html,Photeroid B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-piericidin-a1.html,Piericidin A1,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+piericidin-a1.html,Piericidin A1,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 pinazaphilone-b.html,Pinazaphilone B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 pinselin.html,Pinselin,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 poecillastrin-a.html,Poecillastrin A,depth_qualified_deep_sea_subset,supported_marine_source,Slope
@@ -279,7 +276,7 @@ pseudonocardian-c.html,Pseudonocardian C,depth_qualified_deep_sea_subset,support
 radiclonic-acid.html,radiclonic acid,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 roquefortine.html,Roquefortine,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 rostratin-c.html,Rostratin C,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-salinosporamide-c.html,Salinosporamide C,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+salinosporamide-c.html,Salinosporamide C,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 scrobiculoside-a.html,Scrobiculoside A,depth_qualified_deep_sea_subset,supported_marine_source,Slope
 scrobiculoside-b.html,Scrobiculoside B,depth_qualified_deep_sea_subset,supported_marine_source,Slope
 seco-chaetomugilin-a.html,Seco-chaetomugilin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
@@ -288,7 +285,7 @@ sesterchaetin-a.html,Sesterchaetin A,depth_qualified_deep_sea_subset,supported_m
 sesterchaetin-b.html,Sesterchaetin B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 shamixanthone.html,Shamixanthone,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 sollasin-e.html,Sollasin E,depth_qualified_deep_sea_subset,supported_marine_source,Slope
-sorbicillactone-a.html,Sorbicillactone A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+sorbicillactone-a.html,Sorbicillactone A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 spirograterpene-a.html,Spirograterpene A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiroindimicin-a.html,Spiroindimicin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiroindimicin-b.html,Spiroindimicin B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -304,7 +301,6 @@ talamin-c.html,Talamin C,related_marine_or_RCDB_extension,supported_marine_sourc
 talamin-d.html,Talamin D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 talaperoxide-b.html,Talaperoxide B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 talarominine-a.html,Talarominine A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-talaromycone-a.html,Talaromycone A,scope_pending,scope_pending,Unknown
 tenellone-a.html,Tenellone A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 tenellone-d.html,Tenellone D,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 tenellone-e.html,Tenellone E,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -479,7 +475,7 @@ anomalin-b.html,Anomalin B,related_marine_or_RCDB_extension,supported_marine_sou
 fischexanthone.html,Fischexanthone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 penicinolone.html,Penicinolone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 quinolactacin-a1.html,Quinolactacin A1,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-methyl-8-hydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylate.html,Methyl 8-hydroxy-6-methyl-9-oxo-9H-xanthene-1-carboxylate,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+methyl-8-hydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylate.html,Methyl 8-hydroxy-6-methyl-9-oxo-9H-xanthene-1-carboxylate,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 chrysophanol.html,Chrysophanol,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 aloe-emodin.html,Aloe-emodin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 cottoquinazoline-a.html,Cottoquinazoline A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -646,7 +642,7 @@ gkk1032b.html,GKK1032B,related_marine_or_RCDB_extension,supported_marine_source,
 citreorosein-3-o-sulphate.html,Citreorosein-3-O-sulphate,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 emodin-3-o-sulphate.html,Emodin-3-O-sulphate,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 yicathin-c.html,Yicathin C,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-coniochaetone-b.html,Coniochaetone B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+coniochaetone-b.html,Coniochaetone B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 sclerotinin-c.html,Sclerotinin C,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 moniliphenone.html,Moniliphenone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 phenol-a.html,Phenol A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
@@ -669,7 +665,7 @@ streptoglutarimide-i.html,Streptoglutarimide I,related_marine_or_RCDB_extension,
 streptoglutarimide-j.html,Streptoglutarimide J,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 streptovitacin-a.html,Streptovitacin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 anthcolorin-h.html,Anthcolorin H,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-versicolorin-b.html,Versicolorin B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+versicolorin-b.html,Versicolorin B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 sterigmatin.html,Sterigmatin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 demethylsterigmatocystin.html,Demethylsterigmatocystin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 speramide-b.html,Speramide B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
@@ -702,17 +698,17 @@ sclerodin.html,(+)-Sclerodin,related_marine_or_RCDB_extension,supported_marine_s
 scleroderolide.html,(+)-Scleroderolide,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 sclerodione.html,(+)-Sclerodione,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 physcion.html,Physcion,related_marine_or_RCDB_extension,supported_marine_source,Shallow
-talaromydien-a.html,Talaromydien A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-talaroisocoumarin-a.html,Talaroisocoumarin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspergillumarin-a.html,Aspergillumarin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-peniciisocoumarin-d.html,Peniciisocoumarin D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penicilloxalone-b.html,Penicilloxalone B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspergillumarin-b.html,Aspergillumarin B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-3-hydroxymethyl-6-8-dimethoxycoumarin.html,"3-Hydroxymethyl-6,8-dimethoxycoumarin",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penicifuran-a.html,Penicifuran A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-5-6-8-trihydroxy-4-1-hydroxyethylisocoumarin.html,"5,6,8-Trihydroxy-4-(1-hydroxyethyl)isocoumarin",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-sescandelin.html,Sescandelin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-2-acetamidophenol.html,2-Acetamidophenol,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+talaromydien-a.html,Talaromydien A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+talaroisocoumarin-a.html,Talaroisocoumarin A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+aspergillumarin-a.html,Aspergillumarin A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+peniciisocoumarin-d.html,Peniciisocoumarin D,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+penicilloxalone-b.html,Penicilloxalone B,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+aspergillumarin-b.html,Aspergillumarin B,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+3-hydroxymethyl-6-8-dimethoxycoumarin.html,"3-Hydroxymethyl-6,8-dimethoxycoumarin",related_marine_or_RCDB_extension,supported_marine_source,Shallow
+penicifuran-a.html,Penicifuran A,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+5-6-8-trihydroxy-4-1-hydroxyethylisocoumarin.html,"5,6,8-Trihydroxy-4-(1-hydroxyethyl)isocoumarin",related_marine_or_RCDB_extension,supported_marine_source,Shallow
+sescandelin.html,Sescandelin,related_marine_or_RCDB_extension,supported_marine_source,Shallow
+2-acetamidophenol.html,2-Acetamidophenol,related_marine_or_RCDB_extension,supported_marine_source,Shallow
 monaxanthone-a.html,Monaxanthone A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 monaxanthone-b.html,Monaxanthone B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 monaphenol-a.html,Monaphenol A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
@@ -819,19 +815,19 @@ anthoteibinene-n.html,Anthoteibinene N,depth_qualified_deep_sea_subset,supported
 anthoteibinene-o.html,Anthoteibinene O,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 anthoteibinene-p.html,Anthoteibinene P,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 anthoteibinene-q.html,Anthoteibinene Q,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-acrefurcatone-a.html,Acrefurcatone A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-acremochlorin-n.html,Acremochlorin N,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-1r-2s-3r-3-phenylcyclopentane-1-2-diol.html,"(1R,2S,3R)-3-Phenylcyclopentane-1,2-diol",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-1s-2r-3s-3-phenylcyclopentane-1-2-diol.html,"(1S,2R,3S)-3-Phenylcyclopentane-1,2-diol",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ascochlorin.html,Ascochlorin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-cylindrol-b.html,Cylindrol B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ilicicolin-e.html,Ilicicolin E,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ilicicolin-c.html,Ilicicolin C,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ll-z1272epsilon.html,LL-Z1272epsilon,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-10-deoxy-10-alpha-hydroxyascochlorin.html,10'-Deoxy-10'alpha-hydroxyascochlorin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ascofuranol.html,Ascofuranol,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-ascofuranone.html,Ascofuranone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-chlorocylindrocarpol.html,Chlorocylindrocarpol,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+acrefurcatone-a.html,Acrefurcatone A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+acremochlorin-n.html,Acremochlorin N,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+1r-2s-3r-3-phenylcyclopentane-1-2-diol.html,"(1R,2S,3R)-3-Phenylcyclopentane-1,2-diol",depth_qualified_deep_sea_subset,supported_marine_source,Deep
+1s-2r-3s-3-phenylcyclopentane-1-2-diol.html,"(1S,2R,3S)-3-Phenylcyclopentane-1,2-diol",depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ascochlorin.html,Ascochlorin,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+cylindrol-b.html,Cylindrol B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ilicicolin-e.html,Ilicicolin E,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ilicicolin-c.html,Ilicicolin C,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ll-z1272epsilon.html,LL-Z1272epsilon,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+10-deoxy-10-alpha-hydroxyascochlorin.html,10'-Deoxy-10'alpha-hydroxyascochlorin,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ascofuranol.html,Ascofuranol,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+ascofuranone.html,Ascofuranone,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+chlorocylindrocarpol.html,Chlorocylindrocarpol,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 penicisteroid-d.html,Penicisteroid D,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 penicisteroid-e.html,Penicisteroid E,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 penicisteroid-f.html,Penicisteroid F,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -920,7 +916,7 @@ citrinin-hydrate.html,citrinin hydrate,related_marine_or_RCDB_extension,supporte
 guhypoxylonol-c.html,guhypoxylonol C,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 monankarin-g.html,monankarin G,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 monankarin-h.html,monankarin H,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-nidurufin.html,nidurufin,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+nidurufin.html,nidurufin,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 penicilliode-d.html,penicilliode D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 peyronellone-d.html,peyronellone D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
 xerucitrinic-acid-a.html,xerucitrinic acid A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -1112,11 +1108,11 @@ arthpyrone-i.html,Arthpyrone I,depth_qualified_deep_sea_subset,supported_marine_
 arthpyrone-j.html,Arthpyrone J,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 arthpyrone-k.html,Arthpyrone K,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 apiosporamide.html,Apiosporamide,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-penipacid-a.html,Penipacid A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penipacid-b.html,Penipacid B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penipacid-c.html,Penipacid C,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penipacid-d.html,Penipacid D,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-penipacid-e.html,Penipacid E,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+penipacid-a.html,Penipacid A,depth_qualified_deep_sea_subset,supported_marine_source,Slope
+penipacid-b.html,Penipacid B,depth_qualified_deep_sea_subset,supported_marine_source,Slope
+penipacid-c.html,Penipacid C,depth_qualified_deep_sea_subset,supported_marine_source,Slope
+penipacid-d.html,Penipacid D,depth_qualified_deep_sea_subset,supported_marine_source,Slope
+penipacid-e.html,Penipacid E,depth_qualified_deep_sea_subset,supported_marine_source,Slope
 spiromastilactone-a.html,Spiromastilactone A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiromastilactone-b.html,Spiromastilactone B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiromastilactone-c.html,Spiromastilactone C,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -1130,11 +1126,11 @@ spiromastilactone-j.html,Spiromastilactone J,depth_qualified_deep_sea_subset,sup
 spiromastilactone-k.html,Spiromastilactone K,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiromastilactone-l.html,Spiromastilactone L,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 spiromastilactone-m.html,Spiromastilactone M,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-3-8-dihydroxy-2-methyl-9-oxoxanthene-4-carboxylic-acid-methyl-ester.html,"3,8-Dihydroxy-2-methyl-9-oxoxanthene-4-carboxylic acid methyl ester",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-coniochaetone-j.html,Coniochaetone J,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-7-8-dihydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylic-acid-methyl-ester.html,"7,8-Dihydroxy-6-methyl-9-oxo-9H-xanthene-1-carboxylic acid methyl ester",related_marine_or_RCDB_extension,supported_marine_source,Unknown
-citrinolactone-b.html,Citrinolactone B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-quinolonimide.html,Quinolonimide,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+3-8-dihydroxy-2-methyl-9-oxoxanthene-4-carboxylic-acid-methyl-ester.html,"3,8-Dihydroxy-2-methyl-9-oxoxanthene-4-carboxylic acid methyl ester",depth_qualified_deep_sea_subset,supported_marine_source,Deep
+coniochaetone-j.html,Coniochaetone J,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+7-8-dihydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylic-acid-methyl-ester.html,"7,8-Dihydroxy-6-methyl-9-oxo-9H-xanthene-1-carboxylic acid methyl ester",depth_qualified_deep_sea_subset,supported_marine_source,Deep
+citrinolactone-b.html,Citrinolactone B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+quinolonimide.html,Quinolonimide,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 roquefortine-j.html,Roquefortine J,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 roquefortine-f.html,Roquefortine F,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 divaric-acid.html,Divaric acid,depth_qualified_deep_sea_subset,supported_marine_source,Deep
@@ -1147,17 +1143,17 @@ n-4-hydroxyphenethyl-acetamide.html,N-(4-hydroxyphenethyl)acetamide,depth_qualif
 2-amino-6-hydroxy-1-4-benzoquinone.html,"2-amino-6-hydroxy-[1,4]-benzoquinone",related_marine_or_RCDB_extension,supported_marine_source,Unknown
 biscogniauxone.html,Biscogniauxone,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 sansalvamide-a-amide.html,Sansalvamide A amide,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-sorbicillasin-a.html,Sorbicillasin A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-sorbicillasin-b.html,Sorbicillasin B,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-scirpyrone-k.html,Scirpyrone K,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-trichopyrone.html,Trichopyrone,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-peniginseng-a.html,Peniginseng A,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+sorbicillasin-a.html,Sorbicillasin A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+sorbicillasin-b.html,Sorbicillasin B,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+scirpyrone-k.html,Scirpyrone K,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+trichopyrone.html,Trichopyrone,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+peniginseng-a.html,Peniginseng A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 microindolinone-a.html,Microindolinone A,depth_qualified_deep_sea_subset,supported_marine_source,Deep
-aspewentin-i.html,Aspewentin I,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspewentin-j.html,Aspewentin J,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspewentin-k.html,Aspewentin K,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspewentin-l.html,Aspewentin L,related_marine_or_RCDB_extension,supported_marine_source,Unknown
-aspewentin-m.html,Aspewentin M,related_marine_or_RCDB_extension,supported_marine_source,Unknown
+aspewentin-i.html,Aspewentin I,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+aspewentin-j.html,Aspewentin J,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+aspewentin-k.html,Aspewentin K,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+aspewentin-l.html,Aspewentin L,depth_qualified_deep_sea_subset,supported_marine_source,Deep
+aspewentin-m.html,Aspewentin M,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 trienomycin-h.html,Trienomycin H,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 trienomycin-i.html,Trienomycin I,depth_qualified_deep_sea_subset,supported_marine_source,Deep
 trienomycinol.html,Trienomycinol,depth_qualified_deep_sea_subset,supported_marine_source,Deep

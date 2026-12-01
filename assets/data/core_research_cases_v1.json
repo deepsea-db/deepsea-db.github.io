@@ -1,16 +1,16 @@
 {
   "version": "core-research-cases-20261106.1",
-  "generation": "5eaf51fca295aee837097801267fb08f530c8cd36ed5d9eb5596c8b77f5398fa",
-  "source_sha256": "1b1dc3d7b82e4f74cc23fde34e6faf724d7b3ba35661ed09f8c95eb3227a77b3",
-  "admitted_evidence_sha256": "e14613727f779b342317d618e99a6f00ea5f74e3bffe910540311164932741dc",
+  "generation": "3d01c5a0f2a1faa29423fda588eea40f52bbdf646aaafd60ed086e6cef8cc8f6",
+  "source_sha256": "33a2d1a59a99d64d0c02220073afc6460280a3c988b06f086fa38ae3e1983432",
+  "admitted_evidence_sha256": "605aca4e78f31c300605c1eb5465aa2452708b50d2de02801b3fb1f41bb926aa",
   "taxonomy": {
     "Actinomycetes": {
-      "source_count": 39,
-      "compound_count": 115,
+      "source_count": 38,
+      "compound_count": 114,
       "route": "7-Source-Taxa/bacteria-class-actinomycetes-ca1db147.html"
     },
     "Streptomyces": {
-      "source_count": 22,
+      "source_count": 23,
       "compound_count": 65,
       "route": "7-Source-Taxa/bacteria-genus-streptomyces-bdef82d4.html"
     }

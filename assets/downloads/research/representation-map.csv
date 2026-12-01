@@ -1,0 +1,32 @@
+method,Deep-sea,DrugCentral,LOTUS-11,SymMap-mapped,unique_union_encoded_and_metric_eligible,encoded_dimensions,affinity_rule,script,feature_file,common_cohort,native_counts_scope
+ECFP4_bit,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/ECFP4_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+ECFP4_count,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/ECFP4_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+FCFP4_bit,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/FCFP4_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+FCFP4_count,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/FCFP4_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+ECFP6_bit,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/ECFP6_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+ECFP6_count,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/ECFP6_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+FCFP6_bit,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/FCFP6_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+FCFP6_count,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/FCFP6_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+RDKit_path,1179,2273,2911,6535,11823,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/RDKit_path.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Pattern,1179,2283,2912,6537,11835,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/Pattern.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+MACCS,1179,2283,2912,6537,11835,167.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/MACCS.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+AtomPair_bit,1179,2273,2911,6535,11823,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/AtomPair_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+AtomPair_count,1179,2273,2911,6535,11823,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/AtomPair_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Torsion_bit,1179,2240,2907,6515,11774,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/Torsion_bit.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Torsion_count,1179,2240,2907,6515,11774,2048.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/Torsion_count.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+ERG,1178,2239,2734,5981,11168,315.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/ERG.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Gobbi_Pharm2D,1179,2247,2806,6292,11512,39972.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/Gobbi_Pharm2D.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+MHFP6,1179,2273,2911,6535,11823,2048.0,fraction of matching MinHash coordinates,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/MHFP6.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+RDKit2D,1179,2251,2911,6534,11800,217.0,cosine of shared robust-scaled descriptors,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/RDKit2D.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+PubChem_skfp,1179,2282,2912,6537,11834,881.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/PubChem_skfp.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+MAP4_skfp,1179,2275,2911,6536,11826,2048.0,fraction of matching MinHash coordinates,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/MAP4_skfp.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+MAP4C_official,1179,2283,2912,6537,11835,2048.0,fraction of matching MinHash coordinates,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/MAP4C_official.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Biosynfoni,1179,2261,2911,6532,11809,39.0,cosine,D:results/anaconda_run_20261119_124902/run_cpu_features.py,R:prepared/Biosynfoni.npz,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+Mol2Vec,1179,2283,2912,6537,11835,300.0,cosine,R:mol2vec_reference.py,R:prepared/Mol2Vec.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+GINcontext,1179,2283,2912,6537,11835,300.0,cosine,R:additional_models.py,R:prepared/GINcontext.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+ChemBERTa,1179,2272,2911,6537,11823,384.0,cosine,R:additional_models.py,R:prepared/ChemBERTa.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+CheMeleon,1179,2283,2912,6537,11835,2048.0,cosine,D:tools/models/runners/run_chemeleon.py,R:prepared/CheMeleon.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+MoLFormer,1179,2245,2899,6524,11771,768.0,cosine,D:tools/models/runners/extract_molformer.py,R:prepared/MoLFormer.npy,R:joint31_common_ids.csv.gz,method-specific counts; groups may overlap
+UniMol2,,,,,,768,cosine,R:validated_3d.py,R:UniMol2.npz,R:joint31_common_ids.csv.gz,"see three_dimensional_eligibility.csv; 11598 conformers, 11581 shape metric eligible"
+USR,,,,,,12,1/(1+L1/12),R:independent_shape.py,R:USR.npz,R:joint31_common_ids.csv.gz,"see three_dimensional_eligibility.csv; 11598 conformers, 11581 shape metric eligible"
+USRCAT,,,,,,60,1/(1+L1/12),R:independent_shape.py,R:USRCAT.npz,R:joint31_common_ids.csv.gz,"see three_dimensional_eligibility.csv; 11598 conformers, 11581 shape metric eligible"

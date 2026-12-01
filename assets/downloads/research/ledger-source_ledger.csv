@@ -1,0 +1,12 @@
+,input_rows,rows_with_key,source_structure_hold,unique_full_keys,duplicate_rows_with_key,missing_smiles,suppressed,no_cid,conflicting_full_keys,unresolved_or_partly_resolved_cids,missing_or_invalid_key
+Deep-sea,1246,1181,65,1179,2,0,0,0,0,0,0
+DrugCentral,2875,2283,0,2283,0,592,0,0,0,0,0
+CMAUP,60222,60222,0,60215,7,0,0,0,0,0,0
+TM-MC,23948,23948,0,23937,11,0,0,0,0,0,0
+LOTUS-Streptophyta,552194,552194,0,149845,402349,0,0,0,0,0,0
+LOTUS-11,6431,6431,0,2913,3518,0,0,0,0,0,0
+SymMap-mapped,27690,7545,0,6555,990,0,1655,15742,560,2188,0
+NPAtlas,36454,36454,0,36422,32,0,0,0,0,0,0
+NPASS,203390,203390,0,203290,100,0,0,0,0,0,0
+COCONUT,738793,738793,0,728389,10404,0,0,0,0,0,0
+ChEMBL,2921148,2897819,0,2897819,0,0,0,0,0,0,23329
