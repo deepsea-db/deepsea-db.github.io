@@ -13,7 +13,7 @@ compound_id,compound_name,compound_page,source_profile_ids
 5-4-hydroxybenzyl-hydantoin.html,5-(4'-Hydroxybenzyl)hydantoin,1-Compounds/5-4-hydroxybenzyl-hydantoin.html,src-33cab29930cd1e074f062d62
 5-dehydroxycyclooctatin.html,5-Dehydroxycyclooctatin,1-Compounds/5-dehydroxycyclooctatin.html,src-611247ab1976cad7a2f1d056
 6-ethoxymethyleugenin.html,6-Ethoxymethyleugenin,1-Compounds/6-ethoxymethyleugenin.html,src-74529029adb1308cdd455d07
-6-hydroxybenzothiazole.html,6-Hydroxybenzothiazole,1-Compounds/6-hydroxybenzothiazole.html,src-87263ea792fb52070edd4fef | src-c95271cad9ff8d191ea1ff2a
+6-hydroxybenzothiazole.html,6-Hydroxybenzothiazole,1-Compounds/6-hydroxybenzothiazole.html,src-87263ea792fb52070edd4fef
 6-hydroxymethyleugenin.html,6-Hydroxymethyleugenin,1-Compounds/6-hydroxymethyleugenin.html,src-74529029adb1308cdd455d07
 6-methoxymethyleugenin.html,6-Methoxymethyleugenin,1-Compounds/6-methoxymethyleugenin.html,src-74529029adb1308cdd455d07
 actinophenanthroline-c.html,Actinophenanthroline C,1-Compounds/actinophenanthroline-c.html,src-5d6d6a81f6a82ad5f912e6ac
@@ -69,7 +69,6 @@ filipin-xii.html,Filipin XII,1-Compounds/filipin-xii.html,src-be0daba875af4be691
 filipin-xiii.html,Filipin XIII,1-Compounds/filipin-xiii.html,src-be0daba875af4be691e35b18
 filipin-xiv.html,Filipin XIV,1-Compounds/filipin-xiv.html,src-be0daba875af4be691e35b18
 georgenione-a.html,Georgenione A,1-Compounds/georgenione-a.html,src-33cab29930cd1e074f062d62
-ilamycin-a.html,Ilamycin A,1-Compounds/ilamycin-a.html,src-f31ea34e4427c9883a214ad7
 indole-3-acetic-acid-methyl-ester.html,Indole-3-acetic acid methyl ester,1-Compounds/indole-3-acetic-acid-methyl-ester.html,src-611247ab1976cad7a2f1d056
 kosinostatin.html,Kosinostatin,1-Compounds/kosinostatin.html,src-bd6564159772f0c3cc427b28
 lobophorin-f.html,Lobophorin F,1-Compounds/lobophorin-f.html,src-59735ce15511a5cd85f912f7
@@ -89,6 +88,7 @@ nocapyrone-h.html,Nocapyrone H,1-Compounds/nocapyrone-h.html,src-0497cca189aa7e3
 nocapyrone-i.html,Nocapyrone I,1-Compounds/nocapyrone-i.html,src-0497cca189aa7e3f5c8015a3
 nocapyrone-n.html,Nocapyrone N,1-Compounds/nocapyrone-n.html,src-0497cca189aa7e3f5c8015a3
 nyuzenamide-a.html,Nyuzenamide A,1-Compounds/nyuzenamide-a.html,src-38661886c4b7e3b31465ce46
+physcion.html,Physcion,1-Compounds/physcion.html,src-87263ea792fb52070edd4fef
 piericidin-a1.html,Piericidin A1,1-Compounds/piericidin-a1.html,src-2cee61f01bf20a8e71ba4c88 | src-a91552cc823640f15e7245ec
 pseudonocardian-a.html,Pseudonocardian A,1-Compounds/pseudonocardian-a.html,src-6ba1b842869d6e7971039c71
 pseudonocardian-b.html,Pseudonocardian B,1-Compounds/pseudonocardian-b.html,src-6ba1b842869d6e7971039c71
@@ -113,3 +113,4 @@ streptoprenylindole-a.html,Streptoprenylindole A,1-Compounds/streptoprenylindole
 streptoprenylindole-b.html,Streptoprenylindole B,1-Compounds/streptoprenylindole-b.html,src-611247ab1976cad7a2f1d056
 streptoprenylindole-c.html,Streptoprenylindole C,1-Compounds/streptoprenylindole-c.html,src-611247ab1976cad7a2f1d056
 streptovitacin-a.html,Streptovitacin A,1-Compounds/streptovitacin-a.html,src-7cea2deba95281a06e3b5cee
+thymidine.html,Thymidine,1-Compounds/thymidine.html,src-87263ea792fb52070edd4fef

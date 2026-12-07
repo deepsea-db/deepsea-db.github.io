@@ -21,7 +21,7 @@ src-7bac72ce2e997095ba241afe,Streptomyces cyaneofuscatus M-169,2,2-Strains/strep
 src-7cea2deba95281a06e3b5cee,Streptomyces sp. ZZ741,11,2-Strains/streptomyces-sp-zz741.html,streptoglutarimide-a.html | streptoglutarimide-b.html | streptoglutarimide-c.html | streptoglutarimide-d.html | streptoglutarimide-e.html | streptoglutarimide-f.html | streptoglutarimide-g.html | streptoglutarimide-h.html | streptoglutarimide-i.html | streptoglutarimide-j.html | streptovitacin-a.html
 src-7d5941fb1bbd7243ebcf6ae2,Streptomyces sp. · NTK 937,1,2-Strains/streptomyces-sp-ntk-937-81abaeb7da.html,caboxamycin.html
 src-83c703b45e6f86a8d8f57abd,Streptomyces halstedii · RJA635,1,2-Strains/streptomyces-halstedii-rja635.html,bafilomycin-d.html
-src-87263ea792fb52070edd4fef,Streptomyces sp. SY2255,1,2-Strains/src-87263ea792fb52070edd4fef.html,6-hydroxybenzothiazole.html
+src-87263ea792fb52070edd4fef,Streptomyces sp. SY2255,3,2-Strains/src-87263ea792fb52070edd4fef.html,6-hydroxybenzothiazole.html | physcion.html | thymidine.html
 src-873f802659e9a0f2482445a0,Streptomyces koyangensis SCSIO 5802,3,2-Strains/streptomyces-koyangensis-scsio-5802.html,neoabyssomicin-d.html | neoabyssomicin-e.html | neoabyssomicin-f.html
 src-9492d765685d57a251defd71,Salinispora tropica CNB-392,1,2-Strains/salinispora-tropica-cnb-392.html,salinosporamide-c.html
 src-a90a769cb919c0ec8172badb,Dermacoccus abyssi · MT1.1T,1,2-Strains/dermacoccus-abyssi-mt1-1t.html,dermacozine-m.html
@@ -30,10 +30,8 @@ src-bb0a5945cc1282f80e022e92,Streptomyces niveus SCSIO 3406,1,2-Strains/streptom
 src-bd6564159772f0c3cc427b28,Micromonospora sp. · TP-A0468,1,2-Strains/micromonospora-sp-tp-a0468-471843c7be.html,kosinostatin.html
 src-be0daba875af4be691e35b18,Streptomyces antibioticus OUCT16-23,12,2-Strains/streptomyces-antibioticus-ouct16-23.html,chainin.html | filipin-ii.html | filipin-iii.html | filipin-ix.html | filipin-vi.html | filipin-vii.html | filipin-viii.html | filipin-x.html | filipin-xi.html | filipin-xii.html | filipin-xiii.html | filipin-xiv.html
 src-c12940b0113ee81dd6919d94,Streptomyces albus J1074 (heterologous producer),1,2-Strains/streptomyces-albus-j1074-heterologous-producer.html,berninamycin-j.html
-src-c95271cad9ff8d191ea1ff2a,Mariana Trench-associated actinomycete Streptomyces sp. SY2255,1,2-Strains/mariana-trench-associated-actinomycete-streptomyces-sp-sy2255.html,6-hydroxybenzothiazole.html
 src-ca5f75d350352fbffd81850c,Streptomyces scopuliridis SCSIO ZJ46,2,2-Strains/streptomyces-scopuliridis-scsio-zj46.html,desotamide-a.html | desotamide-b.html
 src-d83a3432d212e95813e304f0,Dermacoccus abyssi · MT1.1 and MT1.2,7,2-Strains/dermacoccus-abyssi-mt1-1-and-mt1-2.html,dermacozine-a.html | dermacozine-b.html | dermacozine-c.html | dermacozine-d.html | dermacozine-e.html | dermacozine-f.html | dermacozine-g.html
 src-f15c1261a6980ee5f3433cde,Serinicoccus profundi MCCC 1A05965T,6,2-Strains/serinicoccus-profundi-mccc-1a05965t.html,3-6-methylpyrazin-2-yl-methyl-1h-indole.html | 4-2-hydroxyphenyl-4-oxobutanoic-acid.html | cyclo-l-pro-l-phe.html | cyclo-l-pro-l-tyr.html | n-4-hydroxyphenethyl-acetamide.html | s-acetylamino-3-indole-propanol.html
-src-f31ea34e4427c9883a214ad7,Streptomyces atratus SCSIO ZH16treptomyces cyaneofuscatus M-169,1,2-Strains/streptomyces-atratus-scsio-zh16treptomyces-cyaneofuscatus-m-169.html,ilamycin-a.html
 src-f7919cc25b77196ed18e2e5d,Marinactinospora thermotolerans SCSIO 00652,1,2-Strains/marinactinospora-thermotolerans-scsio-00652.html,marthiapeptide-a.html
 src-fb10520adb2b86fc46073c87,Streptomyces sp. SCSIO 03032,4,2-Strains/streptomyces-sp-scsio-03032.html,spiroindimicin-a.html | spiroindimicin-b.html | spiroindimicin-c.html | spiroindimicin-d.html

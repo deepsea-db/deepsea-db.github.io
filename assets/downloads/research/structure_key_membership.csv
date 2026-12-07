@@ -83,6 +83,7 @@ BXGHBKTYAIAELJ-QGHHPUGFSA-N,shared,cladosporol-c.html,cladosporol-c.html
 BXIXPQPMKDQMCW-UHFFFAOYSA-N,shared,2-4-oxo-3h-quinazolin-2-yl-benzoic-acid.html,2-4-oxo-3h-quinazolin-2-yl-benzoic-acid.html
 BYFBAJVBSPNIFS-FLPRNSHASA-N,shared,11-epi-chaetomugilin-i.html,11-epi-chaetomugilin-i.html
 BZIQWZMAIGTXIQ-UHFFFAOYSA-N,shared,6-ethoxymethyleugenin.html,6-ethoxymethyleugenin.html
+CAGLNRILNZHCEL-UHFFFAOYSA-O,current_only,,makaluvamine-h.html
 CANUOBPCCLZMKM-JOCHJYFZSA-N,shared,spiroindimicin-c.html,spiroindimicin-c.html
 CAXOIULERYZINL-UHFFFAOYSA-N,shared,1-hydroxy-4-methoxy-2-naphthoic-acid.html,1-hydroxy-4-methoxy-2-naphthoic-acid.html
 CBGDIJWINPWWJW-IYSWYEEDSA-N,shared,citrinin.html,citrinin.html
@@ -103,7 +104,7 @@ CLFRCXCBWIQVRN-UHFFFAOYSA-N,shared,2-5-dihydroxybenzaldehyde.html,2-5-dihydroxyb
 COAFZQMREGTOHZ-VMPITWQZSA-N,shared,penicacid-l.html,penicacid-l.html
 COKHRCLLFPZOEI-UHFFFAOYSA-N,shared,dercitin.html,dercitin.html
 COKOHIJJDUBFRH-PVCXGUDVSA-N,shared,neoabyssomicin-f.html,neoabyssomicin-f.html
-COYQMRKCMVTQJJ-OSLYUKSHSA-N,shared,1-8-dihydroxynaphthol-1-o-alpha-l-rhamnopyranoside.html,1-8-dihydroxynaphthol-1-o-alpha-l-rhamnopyranoside.html
+COYQMRKCMVTQJJ-OSLYUKSHSA-N,paper_only,1-8-dihydroxynaphthol-1-o-alpha-l-rhamnopyranoside.html,
 CPHRCQUGNAGVIB-FWJAZRMLSA-N,shared,12-13-dihydroxyfumitremorgin-c.html,12-13-dihydroxyfumitremorgin-c.html
 CQLALEXRORQSSM-MROQNXINSA-N,shared,penijanthione-d.html,penijanthione-d.html
 CQRBUVKYBKDUQH-UHFFFAOYSA-N,shared,2-5-methylheptyl-quinolin-4-1h-one.html,2-5-methylheptyl-quinolin-4-1h-one.html
@@ -129,16 +130,19 @@ DBOYWNZMNYPHPU-DIKZAOQTSA-N,shared,poloncosidin-i.html,poloncosidin-i.html
 DBOYWNZMNYPHPU-FWYHTVATSA-N,shared,poloncosidin-j.html,poloncosidin-j.html
 DBOYWNZMNYPHPU-JPVRTMAQSA-N,shared,poloncosidin-h.html,poloncosidin-h.html
 DBVWIRSJSMXLIW-UHFFFAOYSA-N,shared,phenylcandilide-b.html,phenylcandilide-b.html
-DBXHPZZOVLNOBW-YGBZGYNCSA-N,shared,stachybotrysin-a.html,stachybotrysin-a.html
+DBXHPZZOVLNOBW-YGBZGYNCSA-N,paper_only,stachybotrysin-a.html,
 DCFMBIFCAAFNLH-IXPVHAAZSA-N,shared,anthoteibinene-f.html,anthoteibinene-f.html
 DCPWYLSPIAHJFU-YKRRISCLSA-N,shared,amicoumacin-a.html,amicoumacin-a.html
+DDEIVQQAUQFNEC-ISVRVONHSA-N,current_only,,8-acetoxyepicoccin-d.html
 DDPIWFDUZCQTHP-UHFFFAOYSA-N,shared,phenylcandilide-d.html,phenylcandilide-d.html
+DDUHZTYCFQRHIY-RBHXEPJQSA-N,current_only,,griseofulvin.html
 DEDISAPWHIUADD-YKJXYISPSA-N,shared,phaseolorin-c.html,phaseolorin-c.html
 DESDOLHJBVTOSK-RFZPYJOHSA-N,shared,peniciphenalenin-b.html,peniciphenalenin-b.html
 DFBPEANROHKUNC-FATJJJSSSA-N,shared,eutyperemophilane-x.html,eutyperemophilane-x.html
 DFFDITIPGVHSCQ-SXSWZKGYSA-N,shared,harzianol-m.html,harzianol-m.html
 DFGUDCVWSOKLAH-DEOSSOPVSA-N,shared,dermacozine-d.html,dermacozine-d.html
 DFGYGTWTXGTQIC-FIOCPMRGSA-N,shared,berkedrimane-b.html,berkedrimane-b.html
+DHEUJCSWBYWXHR-ZPGRZCPFSA-N,current_only,,discorhabdin-w.html
 DHFJOJSLTRAUFK-DRABBMOASA-N,shared,eutyperemophilane-g.html,eutyperemophilane-g.html
 DHFJOJSLTRAUFK-RBDSIQFVSA-N,shared,eutyperemophilane-h.html,eutyperemophilane-h.html
 DHFKOIHDEUOUQI-MYQWFSQQSA-N,shared,eutyperemophilane-d.html,eutyperemophilane-d.html
@@ -177,6 +181,7 @@ DWJRXSZPSOQYDZ-AZGGKPGBSA-N,shared,phomaligol-a1.html,phomaligol-a1.html
 DWJRXSZPSOQYDZ-MCCGJVOXSA-N,shared,phomaligol-a.html,phomaligol-a.html
 DXFYWCJZWZCVNA-SWHWYLDUSA-N,shared,cyclopiumolide-a.html,cyclopiumolide-a.html
 DXZREYMSIRCHNS-UHFFFAOYSA-N,shared,methyl-trimethoxy-nicotinamidobenzamidobenzoate-pmid33106626.html,methyl-trimethoxy-nicotinamidobenzamidobenzoate-pmid33106626.html
+DYPZSJAFJARDLC-FVCPCXLRSA-N,current_only,,7-demethoxyrostratin-c.html
 DYXMXXQSBHUIKF-ABMFUHRTSA-N,shared,phaseolorin-d.html,phaseolorin-d.html
 DZMVLCHQYDIVOB-UHFFFAOYSA-N,shared,fischexanthone.html,fischexanthone.html
 DZTVSCWBFILMRF-LLVKDONJSA-N,shared,anthoteibinene-i.html,anthoteibinene-i.html
@@ -200,8 +205,8 @@ FIQAIBARTVFFLO-SBJFKYEJSA-N,shared,trichoacorenol-c.html,trichoacorenol-c.html
 FIVPIPIDMRVLAY-RBJBARPLSA-N,shared,gliotoxin.html,gliotoxin.html
 FIWGHPWABNTDTF-FBSUYERJSA-N,shared,speradine-c1.html,speradine-c1.html
 FIWHJFZNEXSLSN-BQBZGAKWSA-N,shared,3-ethylcyclopent-3-ene-12-diol.html,3-ethylcyclopent-3-ene-12-diol.html
-FJAZFAHKUIAABK-KYJUHHDHSA-N,shared,citreamicin-epsilon-a.html,citreamicin-epsilon-a.html
-FJAZFAHKUIAABK-XZWHSSHBSA-N,shared,citreamicin-epsilon-b.html,citreamicin-epsilon-b.html
+FJAZFAHKUIAABK-KYJUHHDHSA-N,paper_only,citreamicin-epsilon-a.html,
+FJAZFAHKUIAABK-XZWHSSHBSA-N,paper_only,citreamicin-epsilon-b.html,
 FKKMURCACKTHIO-NZBPQXDJSA-N,shared,penigrisacid-b.html,penigrisacid-b.html
 FLHQAMWKNPOTDV-TVQRCGJNSA-N,shared,quinolactacin-a1.html,quinolactacin-a1.html
 FLYKWDUJFCRUET-VRIAYSOYSA-N,paper_only,maclafungin.html,
@@ -262,6 +267,7 @@ GRTLMVCOFHTXMV-SDYRXQIXSA-N,shared,pestalotiopen-b.html,pestalotiopen-b.html
 GTTVRGKJJWIAKN-UHFFFAOYSA-N,shared,3-4-dihydroxy-5-3-hydroxy-5-methylphenoxy-benzoic-acid.html,3-4-dihydroxy-5-3-hydroxy-5-methylphenoxy-benzoic-acid.html
 GUKUCMIJKFLKKJ-UHFFFAOYSA-N,shared,dermacozine-h.html,dermacozine-h.html
 GUXDHNIKRQCWIE-ZDZUEPJSSA-N,shared,6alpha-21-21-o-dihydroophiobolin-g.html,6alpha-21-21-o-dihydroophiobolin-g.html
+GVEOMNJXMUCGMT-UHFFFAOYSA-O,current_only,,makaluvamine-n.html
 GVRHDMLVJZRFJT-UHFFFAOYSA-N,shared,junceellonoid-d.html,junceellonoid-d.html
 GWQAOVFVUUAQKJ-KBXIAJHMSA-N,shared,eutypeterpene-j.html,eutypeterpene-j.html
 GXWKLPJDISLIRF-UXBLZVDNSA-N,shared,nocapyrone-n.html,nocapyrone-n.html
@@ -329,6 +335,8 @@ IGFHVDNCZHMMPP-UHFFFAOYSA-N,shared,2-7-methylnonyl-quinolin-4-1h-one.html,2-7-me
 IGYZEKLJQWCRPT-UHFFFAOYSA-N,shared,thielavin-k.html,thielavin-k.html
 IJEHYEVNWOYGMS-WGUBEYSISA-N,shared,ilicicolin-c.html,ilicicolin-c.html
 IJWLNMJZIYNUSN-UHFFFAOYSA-N,shared,4-carbglyceryl-3-3-dihydroxy-5-5-dimethyldiphenyl-ether.html,4-carbglyceryl-3-3-dihydroxy-5-5-dimethyldiphenyl-ether.html
+IJXYPZZJVRZOKO-ODEQHBSOSA-N,current_only,,citreohybridonol-b.html
+IKKIGBFMFYLXGH-UHFFFAOYSA-N,current_only,,spiromastixone-a.html
 ILFZZRUYNXAHIC-KCJUWKMLSA-N,shared,monankarin-h.html,monankarin-h.html
 ILFZZRUYNXAHIC-LDYMZIIASA-N,shared,peniorizin-b.html,peniorizin-b.html
 ILIJQVFCJRINDR-KPKJPENVSA-N,shared,penipacid-d.html,penipacid-d.html
@@ -339,6 +347,7 @@ INYKOKWQPSFHMV-QPUJVOFHSA-N,shared,phomtersine-a.html,phomtersine-a.html
 INZIJDFRHDGULD-UHFFFAOYSA-N,shared,3-o-methylviridicatol.html,3-o-methylviridicatol.html
 IOJVZWHVZJARPN-LLVKDONJSA-N,shared,peniciisocoumarin-d.html,peniciisocoumarin-d.html
 IOTOMJABPRAWHP-RVHSVWNMSA-N,shared,georgenione-a.html,georgenione-a.html
+IOYQGXYNQRRATP-AWEZNQCLSA-N,current_only,,benzodiazeinedione.html
 IPWQQPWOJGHOQI-KLEXHFHZSA-N,shared,neocucurbol-g.html,neocucurbol-g.html
 IQBUQLYYAHHCGX-LRSNFHFMSA-N,shared,dehydroaustinol.html,dehydroaustinol.html
 IQFYYKKMVGJFEH-XLPZGREQSA-N,shared,thymidine.html,thymidine.html
@@ -355,6 +364,7 @@ IVNCZNABHAOMIB-AWEZNQCLSA-N,shared,brevianamide-n.html,brevianamide-n.html
 IVQSLLHVPILGQY-CSCCFPDDSA-N,shared,arthpyrone-d.html,arthpyrone-d.html
 IWEWBMXQBBXTJX-UHFFFAOYSA-N,shared,amycolachromone-b.html,amycolachromone-b.html
 IWOYVIQOJCFZEP-XFEHBMGASA-N,shared,oxisterigmatocystin-c.html,oxisterigmatocystin-c.html
+IWQFYWITNQDEGF-ISOVBQQUSA-N,current_only,,kosinostatin.html
 IXEKUSSTAAFIKN-FKBRWOSRSA-N,shared,spirograterpene-a.html,spirograterpene-a.html
 IXGUNSHOXQIWHW-BUAIGUDTSA-N,shared,andrastone-d.html,andrastone-d.html
 IZDYDGGWQJJTJL-UCHYQOOUSA-N,shared,arthpyrone-h.html,arthpyrone-h.html
@@ -371,6 +381,7 @@ JDJGKJGRHAOQIF-UGSJSWHKSA-N,shared,8-9-dihydroxy-8-9-deoxyaspyrone.html,8-9-dihy
 JEGYHIKVYHOKQY-PNDCXJIESA-N,shared,5-18-dedihydroxycyclooctatin.html,5-18-dedihydroxycyclooctatin.html
 JEKQFRKURJOVHW-MGPWUWPFSA-N,shared,neocucurbol-a.html,neocucurbol-a.html
 JGCSKOVQDXEQHI-UHFFFAOYSA-N,shared,1-phenazinecarboxylic-acid.html,1-phenazinecarboxylic-acid.html
+JGLXRTLGZYXTLO-STHXJFEJSA-N,current_only,,stachybotrysin-a.html
 JGPJOBKNJPPDNO-KAOXEZKKSA-N,shared,calamusin-e.html,calamusin-e.html
 JICCDSOXRQWNCM-MHECFPHRSA-N,shared,aspernolide-d.html,aspernolide-d.html
 JIGNKMYPEPDDLL-MRVPVSSYSA-N,shared,spiromastilactone-k.html,spiromastilactone-k.html
@@ -387,6 +398,7 @@ JOXQRCQSTGKMFA-IBXPANGUSA-N,shared,oxisterigmatocystin-a.html,oxisterigmatocysti
 JOXQRCQSTGKMFA-LAGHKUAJSA-N,shared,oxisterigmatocystin-b.html,oxisterigmatocystin-b.html
 JPANATRWCFTRDD-HTQZYQBOSA-N,shared,leptosphaerone-c.html,leptosphaerone-c.html
 JPDSHMGNMVVJML-LUDGVEMVSA-N,shared,pyrrospirone-j.html,pyrrospirone-j.html
+JPXZJDMFVHWBKF-FYIDHJFOSA-N,current_only,,brevione-h.html
 JQCNBRBWHQWPPW-LLVKDONJSA-N,shared,spiromastilactone-h.html,spiromastilactone-h.html
 JQZKTXYRILPWGP-HNNXBMFYSA-N,shared,streptoglutarimide-c.html,streptoglutarimide-c.html
 JRYVZFSZYSSGGG-HZGVNTEJSA-N,shared,peniorizin-e.html,peniorizin-e.html
@@ -407,7 +419,7 @@ JXPYANFTZBPENQ-JLIUZTLYSA-N,shared,botryotin-a.html,botryotin-a.html
 JYINNDQRROYTKO-BZNIZROVSA-N,shared,aspergillusone-b.html,aspergillusone-b.html
 JYVXNLLUYHCIIH-ZCFIWIBFSA-N,shared,r-mevalonolactone.html,r-mevalonolactone.html
 JZQFWTNEUBVJCY-JDMXSVICSA-N,shared,streptoglutarimide-h.html,streptoglutarimide-h.html
-JZQKTMZYLHNFPL-UHFFFAOYSA-N,shared,decadienal.html,decadienal.html
+JZQKTMZYLHNFPL-UHFFFAOYSA-N,paper_only,decadienal.html,
 KAAUXIBLINWKFU-UHFFFAOYSA-N,shared,engyodontiumin-a.html,engyodontiumin-a.html
 KAZREVDICMUGDL-NSHDSACASA-N,shared,methyl-3-acetamido-3-phenylpropanoate.html,methyl-3-acetamido-3-phenylpropanoate.html
 KBLZKAKKJPDYKJ-UHFFFAOYSA-N,shared,solerole.html,solerole.html
@@ -445,7 +457,8 @@ KPLJEKBVCHDNKM-VLKPWHLASA-N,shared,crannenol-c.html,crannenol-c.html
 KPUOKNHMWKNLJE-LIDJKPORSA-N,shared,decumbenone-a.html,decumbenone-a.html
 KPZYYKDXZKFBQU-UHFFFAOYSA-N,shared,1-phenazinecarboxamide.html,1-phenazinecarboxamide.html
 KQJUPJPMSHSUKV-ZDSQKVDBSA-N,shared,penicitrinol-c.html,penicitrinol-c.html
-KQNZDYYTLMIZCT-JBQJALHGSA-N,shared,brefeldin-a.html,brefeldin-a.html
+KQNZDYYTLMIZCT-JBQJALHGSA-N,paper_only,brefeldin-a.html,
+KQNZDYYTLMIZCT-KQPMLPITSA-N,current_only,,brefeldin-a.html
 KQZYXEIFYZNONO-MNOVXSKESA-N,shared,fischerin-a.html,fischerin-a.html
 KQZYXEIFYZNONO-QWRGUYRKSA-N,shared,fischerin-b.html,fischerin-b.html
 KRBONJPXVIBADG-UHFFFAOYSA-N,shared,dermacozine-f.html,dermacozine-f.html
@@ -524,7 +537,7 @@ LTCHIIZQPDBMMX-UHFFFAOYSA-N,shared,talamin-a.html,talamin-a.html
 LTIPOSPLWJFHFJ-HZAKCSEPSA-N,shared,aplysiopsene-d.html,aplysiopsene-d.html
 LTMJJMNIPUQFPU-UHFFFAOYSA-N,shared,thielavin-z7.html,thielavin-z7.html
 LUDSYVZWTXPHMJ-UTRMSSBJSA-N,shared,kipukasin-k.html,kipukasin-k.html
-LUXVNRWXTIGBCS-VGXJLDHXSA-N,shared,chaetosemin-e.html,chaetosemin-e.html
+LUXVNRWXTIGBCS-VGXJLDHXSA-N,paper_only,chaetosemin-e.html,
 LWHJBOUADCHVAV-SECBINFHSA-N,shared,penicilloxalone-b.html,penicilloxalone-b.html
 LWMKDRSIMLTGDK-TZEVRYHJSA-N,shared,anicequol.html,anicequol.html
 LXAPSVSKXGPKKY-UTJZJXFBSA-N,shared,purpuride-b.html,purpuride-b.html
@@ -543,19 +556,21 @@ MCRAZTCIOWXLIZ-CIXNUXDNSA-N,shared,asperochratide-d.html,asperochratide-d.html
 MCRAZTCIOWXLIZ-XLNILURESA-N,shared,asperochratide-e.html,asperochratide-e.html
 MCZGULRNABWNGO-BVDKVYIQSA-N,shared,tersaphilone-c.html,tersaphilone-c.html
 MDFZYGLOIJNNRM-OAJDADRGSA-N,shared,helvolic-acid.html,helvolic-acid.html
-MDYSLOGZXCWLSL-MUKMEUIDSA-N,shared,3-anhydro-6-epi-ophiobolin-a.html,3-anhydro-6-epi-ophiobolin-a.html
+MDYSLOGZXCWLSL-MUKMEUIDSA-N,paper_only,3-anhydro-6-epi-ophiobolin-a.html,
 MDYYEOSEENLENS-QZLYAUFESA-N,shared,12-acetoxybisabolen-1-ol.html,12-acetoxybisabolen-1-ol.html
 MFJASCFAUMWBMV-UHFFFAOYSA-N,shared,makaluvamine-k.html,makaluvamine-k.html
 MGGMNKJGDSNTKZ-UHFFFAOYSA-N,shared,thielavin-a.html,thielavin-a.html
 MHEQAGZRKUPKDN-RNCFNFMXSA-N,shared,clearanol-d.html,clearanol-d.html
 MHEQAGZRKUPKDN-ZANVPECISA-N,shared,clearanol-e.html,clearanol-e.html
 MHOOPNKRBMHHEC-HZIBQTDNSA-N,shared,terrein.html,terrein.html
-MHXKMAAKEHGISP-MROKOONJSA-N,shared,anthracimycin.html,anthracimycin.html
+MHXKMAAKEHGISP-CTMZSLNWSA-N,current_only,,anthracimycin.html
+MHXKMAAKEHGISP-MROKOONJSA-N,paper_only,anthracimycin.html,
 MICREMKKPHNKKJ-WQIVTIEGSA-N,shared,arthpyrone-g.html,arthpyrone-g.html
 MIGDXSIYPPSPQT-VSVMUBLBSA-N,paper_only,epicoccin-o.html,
 MJCHJLWNXODVGT-XMMPIXPASA-N,shared,terrelactone-a-pmid33106626.html,terrelactone-a-pmid33106626.html
 MJZHMSVXOFMDTF-UHFFFAOYSA-N,shared,thielavin-z6.html,thielavin-z6.html
 MKCNZTDKXFFGAR-XYYIANASSA-N,shared,penicacid-u.html,penicacid-u.html
+MLDFAXSXLVAFNZ-KLNPASKUSA-N,current_only,,cottoquinazoline-a.html
 MLUAYUWFBGUTHY-UHFFFAOYSA-N,shared,chrysine-a.html,chrysine-a.html
 MMLIWSHMBLYSKS-PZCBZQGPSA-N,shared,filipin-vii.html,filipin-vii.html
 MMVVQWHXKIAXOJ-XYHAGOFUSA-N,shared,penicyclone-a.html,penicyclone-a.html
@@ -582,11 +597,14 @@ MXGMZMKTWCNKRS-OPAMFIHVSA-N,shared,shamixanthone.html,shamixanthone.html
 MXZNZZJLGOWQFM-AZAGILFBSA-N,shared,ai-77-h.html,ai-77-h.html
 MXZNZZJLGOWQFM-MNSPSGFLSA-N,shared,ai-77-f.html,ai-77-f.html
 MYDJDVOVZVSVIE-ZETCQYMHSA-N,shared,scleroderolide.html,scleroderolide.html
+MYLOBISKHDRNEW-YWRIIOLWSA-N,current_only,,citreohybridonol.html
 MZEKQPUYJNYRKQ-GRGZDECISA-N,shared,andrastone-b.html,andrastone-b.html
 NAXVRXZCCDCICG-LPMPVVGESA-N,shared,spirotryprostatin-f.html,spirotryprostatin-f.html
 NBKGSYAERDKASO-UHFFFAOYSA-N,shared,dermacozine-m.html,dermacozine-m.html
 NBTZRFXBXREKRF-UHFFFAOYSA-N,shared,alternapyrone-b.html,alternapyrone-b.html
 NCCWCZLEACWJIN-UHFFFAOYSA-N,shared,methyl-orsellinate.html,methyl-orsellinate.html
+NDCDPFWRTBREII-BFRCOSIASA-N,current_only,,16-epi-citreohybriddione-a.html
+NDCDPFWRTBREII-OXEXXQGRSA-N,current_only,,citreohybriddione-a.html
 NDYIQSCPWYVZEJ-UHFFFAOYSA-N,shared,6-hydroxymethyleugenin.html,6-hydroxymethyleugenin.html
 NDZXLILZQFUNLL-TVLCNXBWSA-N,shared,streptoglutarimide-j.html,streptoglutarimide-j.html
 NEMKJBVVPNFVCU-VDNWNZSNSA-N,shared,purpuride.html,purpuride.html
@@ -610,6 +628,7 @@ NMTGECQOKDXWRX-MOXGXCLJSA-N,shared,lithocaldehyde-a.html,lithocaldehyde-a.html
 NMTGECQOKDXWRX-QSFXBCCZSA-N,shared,lithocaldehyde-b.html,lithocaldehyde-b.html
 NNADFONXCWKMRA-UHFFFAOYSA-N,shared,7-8-dihydroxy-3-methyl-3-4-dihydroisocoumarin.html,7-8-dihydroxy-3-methyl-3-4-dihydroisocoumarin.html
 NNDMFDQXMDHRKP-UHIYGHRMSA-N,shared,cyclopiumolide-b.html,cyclopiumolide-b.html
+NNGUCZKIHFDFHF-DBZVJGCJSA-N,current_only,,andrastin-g.html
 NNMAETBPGAMTQR-CWVLRPJJSA-N,shared,penicipyrroether-a.html,penicipyrroether-a.html
 NNMXBSVSMKJXIW-DYUZSJPPSA-N,shared,eutypellazine-c.html,eutypellazine-c.html
 NNNPTHYQKQZIDE-NUPCUBJNSA-N,shared,andrastin-f.html,andrastin-f.html
@@ -644,21 +663,25 @@ NYWVBLOSBSPSMK-WRLHWRDQSA-N,shared,filipin-xi.html,filipin-xi.html
 NZNWTLCVZHTAQS-ILCZHQDMSA-N,shared,eutypellazine-i.html,eutypellazine-i.html
 OATSAFJJXLRNTB-RWQFDMOFSA-N,shared,chloro-eremophilane-4-pmid23612371.html,chloro-eremophilane-4-pmid23612371.html
 OAZAJOMBGGJIBB-UHFFFAOYSA-N,shared,chaetoquadrin-d.html,chaetoquadrin-d.html
+OCASUJQADIOVTC-FPTZHUSYSA-N,current_only,,cottoquinazoline-h.html
 ODODGFQLHOGQIL-ZHKNGJSNSA-N,shared,neoabyssomicin-d.html,neoabyssomicin-d.html
 OEMRRRXBXDYSJD-GKINPVFPSA-N,shared,8-hydroxyconiothyrinone-b.html,8-hydroxyconiothyrinone-b.html
 OFCCLBSXOFGTTE-RNFRBKRXSA-N,shared,2r-3s-5-8-dihydroxy-2-3-7-trimethylisochroman-1-one.html,2r-3s-5-8-dihydroxy-2-3-7-trimethylisochroman-1-one.html
 OFLKDSVVSUUESH-UHFFFAOYSA-N,shared,phomopyronol.html,phomopyronol.html
+OGJCZLOIKMTMKF-GXWOQWCDSA-N,current_only,,4-hydroxy-mycophenolic-acid.html
 OGMRIRZMHVEYTP-YIUPMNOESA-N,shared,phaseolorin-a.html,phaseolorin-a.html
 OGNOJEQUKKDYNU-GXFFZTMASA-N,shared,3-benzyl-6-hydroxymethyl-3-methylthio-piperazine-2-5-dione.html,3-benzyl-6-hydroxymethyl-3-methylthio-piperazine-2-5-dione.html
 OGXNFSOEIVPPSG-UHFFFAOYSA-N,shared,3-3-di1h-indol-3-yl-1-2-propandiol.html,3-3-di1h-indol-3-yl-1-2-propandiol.html
 OHHXJWHRQGZQJM-CMDKCIDSSA-N,shared,phomoxanthone-a.html,phomoxanthone-a.html
 OHMGZDVFGNNXMK-ZETCQYMHSA-N,shared,stapyrone-g.html,stapyrone-g.html
+OIHNLYQDQZSUTR-HIMXQRAGSA-N,current_only,,peniciversiol-c.html
 OIUPBOONLQPLQI-UHFFFAOYSA-N,shared,striatisporolide-a.html,striatisporolide-a.html
 OIUTUDZPVAEFTJ-UHFFFAOYSA-N,shared,2-4-hydroxy-3-methoxyphenylquinazolin-4-3h-one.html,2-4-hydroxy-3-methoxyphenylquinazolin-4-3h-one.html
 OJAWJOGVJGBZMT-UHFFFAOYSA-N,shared,solitumidine-e-racemic.html,solitumidine-e-racemic.html
 OKADMBOQMQFCGF-UHFFFAOYSA-N,shared,penithochromone-d.html,penithochromone-d.html
 OKCSFSJTCWBHDS-IBAFEFNYSA-N,shared,penicipyrrodiether-a.html,penicipyrrodiether-a.html
 OKIFUMKZCFNGTL-QWFGBESBSA-N,shared,5-dehydroxycyclooctatin.html,5-dehydroxycyclooctatin.html
+OLEMIURMTKKFSE-UHFFFAOYSA-O,current_only,,makaluvamine-p.html
 OLIPWSSLWWMAAT-WBILKINKSA-N,shared,brevianamide-v.html,brevianamide-v.html
 OLNWXDSPIWDJOB-QWQUUMHVSA-N,shared,loihichelin-d.html,loihichelin-d.html
 OLWGLSCBBRIVGJ-UHFFFAOYSA-N,shared,moniliphenone.html,moniliphenone.html
@@ -666,6 +689,7 @@ ONBUUVPMBJOPQE-RUDMXATFSA-N,shared,methyl-6-4-6-dihydroxy-7-methyl-3-oxo-isobenz
 ONECZFKUWUBNAO-YQWLYJFGSA-N,shared,arthpyrone-i.html,arthpyrone-i.html
 ONFSIZSQFFUXFX-UFWSBYILSA-N,shared,lipoamicoumacin-c.html,lipoamicoumacin-c.html
 ONYORFONEVYVLW-GXBWMHEBSA-N,paper_only,xerucitrinin-a.html,
+ONYORFONEVYVLW-MLRWUYSVSA-N,current_only,,xerucitrinin-a.html
 OOIYDCZXWGFDDL-VKUFQHAMSA-N,shared,macrophorin-a.html,macrophorin-a.html
 OOXAUJHQOAMJFY-PELKAZGASA-N,shared,penilumamide-k.html,penilumamide-k.html
 OPGMCZHONQVYIX-MPKXVKKWSA-N,shared,anthoteibinene-n.html,anthoteibinene-n.html
@@ -677,6 +701,7 @@ OVXHRXJLYVVSDE-IDRBOKDNSA-N,shared,peniginsengin-c.html,peniginsengin-c.html
 OWBTWZBJRVBXIC-UHFFFAOYSA-N,shared,nortopsentin-c.html,nortopsentin-c.html
 OXSFCDRDOGJVIY-UHFFFAOYSA-N,shared,monodictyxanthone.html,monodictyxanthone.html
 OXYHCJXCSRLZMN-PHJDVCAJSA-N,shared,cladosporiumin-o.html,cladosporiumin-o.html
+OYIOOFYGEKWTPR-CQSZACIVSA-N,current_only,,penicilactone-a.html
 OYVXMUMDQLVAJD-COLVAYQJSA-N,shared,eutyperemophilane-o.html,eutyperemophilane-o.html
 OYYGLHVBHWEGNR-GARJFASQSA-N,shared,1s-2r-3s-3-phenylcyclopentane-1-2-diol.html,1s-2r-3s-3-phenylcyclopentane-1-2-diol.html
 OYYGLHVBHWEGNR-MXWKQRLJSA-N,shared,1r-2s-3r-3-phenylcyclopentane-1-2-diol.html,1r-2s-3r-3-phenylcyclopentane-1-2-diol.html
@@ -716,6 +741,7 @@ PMGOPHXWOQZNND-UHFFFAOYSA-N,shared,6-methyl-3-methylbutanoate-7-hydroxy-5-methox
 PMQSGJOHQRSUGR-NTEUORMPSA-N,shared,penipacid-a.html,penipacid-a.html
 PMUYURQMFKPJTK-UHFFFAOYSA-N,shared,penithochromone-c.html,penithochromone-c.html
 PNLIPZGEIYQYJH-VAOXKFHESA-N,shared,botryotin-h.html,botryotin-h.html
+PNZUHMALUWDEMC-NNNIJISHSA-N,current_only,,chrysamide-b.html
 POEYRUBMWIOMTB-LTQSKDJASA-N,shared,fumiquinazoline-c.html,fumiquinazoline-c.html
 PPEPKULENIXILK-IYSWYEEDSA-N,shared,decarboxydihydrocitrinone.html | stoloniferol-b.html,decarboxydihydrocitrinone.html | stoloniferol-b.html
 PPZWAJHYVRKUKB-BPXWMNIUSA-N,shared,crambescidin-800.html,crambescidin-800.html
@@ -753,6 +779,7 @@ QLBDBPMUFILYQL-GSVOUGTGSA-N,shared,spiromastilactone-a.html,spiromastilactone-a.
 QLGBMJAKRNXWHJ-QCYUWTFZSA-N,shared,brevione-k.html,brevione-k.html
 QLIQFAPFCLBPOK-WBJINQHTSA-N,shared,citridone-e.html,citridone-e.html
 QLOOWQVCXQPADP-UMHNQWNOSA-N,shared,speradine-f.html,speradine-f.html
+QMGDWNORFRRVRY-YJMKDLIASA-N,current_only,,lithocarpin-a.html
 QMNZQJIPOGEXDT-UHFFFAOYSA-N,shared,6-3-carboxybutyl-7-hydroxy-5-methoxy-4-methylphthalan-1-one.html,6-3-carboxybutyl-7-hydroxy-5-methoxy-4-methylphthalan-1-one.html
 QODMDDPONHCLRL-RUNIKJMKSA-N,shared,cladosporium-b.html,cladosporium-b.html
 QOHCECCKIAVOOH-WJQJLFQASA-N,shared,5-hydroxy-6-ene-epicoccin-g.html,5-hydroxy-6-ene-epicoccin-g.html
@@ -795,7 +822,7 @@ RHXWMEGUADTGSQ-VHDGCEQUSA-N,shared,eutypeterpene-l.html,eutypeterpene-l.html
 RIEQMDVDLOMXGI-UHFFFAOYSA-N,shared,1-3-di-o-methyl-norsolorinic-acid.html,1-3-di-o-methyl-norsolorinic-acid.html
 RIPTXEYETNEHKC-UHFFFAOYSA-N,shared,frajunolide-a.html,frajunolide-a.html
 RIVVNGIVVYEIRS-UHFFFAOYSA-N,shared,divaric-acid.html,divaric-acid.html
-RJBLTWFNTVOUOI-UHFFFAOYSA-N,shared,makaluvamine-n.html,makaluvamine-n.html
+RJBLTWFNTVOUOI-UHFFFAOYSA-N,paper_only,makaluvamine-n.html,
 RJJDKIHIWFKVMZ-QGSQAARQSA-N,shared,candindole-b.html,candindole-b.html
 RJLLKGPGZLQILJ-HKNVGMCVSA-N,shared,arthpyrone-c.html,arthpyrone-c.html
 RJNCATAHKZHALW-AWEZNQCLSA-N,shared,streptoprenylindole-c.html,streptoprenylindole-c.html
@@ -850,7 +877,7 @@ SGYBXSOUHFVSHJ-GAGRUMFHSA-N,paper_only,scrobiculoside-b.html,
 SHBNTXRJWGWSCS-UHFFFAOYSA-N,shared,frajunolide-e.html,frajunolide-e.html
 SLFJNCYZBMUTFR-PIVDIINCSA-N,shared,isoversiol-f.html,isoversiol-f.html
 SLFJNCYZBMUTFR-ZZIHQOKHSA-N,shared,12-13-dedihydroversiol.html,12-13-dedihydroversiol.html
-SLQKYSPHBZMASJ-QKPORZECSA-N,shared,fecosterol.html,fecosterol.html
+SLQKYSPHBZMASJ-QKPORZECSA-N,paper_only,fecosterol.html,
 SLTQXDDQAOXVOE-NWXBLFQYSA-N,shared,4s-8-dihydroxy-10-o-methyldendryol-e.html,4s-8-dihydroxy-10-o-methyldendryol-e.html
 SMXLQFFZIGGYHT-PJXYTPJLSA-N,shared,15-o-methyl-ml-236a.html,15-o-methyl-ml-236a.html
 SNAVUESMLHTSHM-HNNXBMFYSA-N,shared,14-hydroxycyclopeptine.html,14-hydroxycyclopeptine.html
@@ -864,6 +891,7 @@ SPWSUFUPTSJWNG-JJUKSXGLSA-N,shared,roquefortine.html,roquefortine.html
 SQACMUGKTKNAMU-UHFFFAOYSA-N,shared,3-hydroxy-5-3-hydroxy-5-methylphenoxy-benzoic-acid.html,3-hydroxy-5-3-hydroxy-5-methylphenoxy-benzoic-acid.html
 SSAJHBRDLPTZLZ-UHFFFAOYSA-N,shared,dermacozine-c.html,dermacozine-c.html
 SSBSKLSIZKVBFF-UHFFFAOYSA-N,shared,sydowinin-b.html,sydowinin-b.html
+STCMSNWIFKZLCO-UHFFFAOYSA-O,current_only,,makaluvamine-i.html
 STOJRKXBKXRJTH-FDHZTJNISA-N,shared,phomoxanthone-g.html,phomoxanthone-g.html
 SUKUXPYQCJFIJH-HGPDSQILSA-N,shared,eutypeterpene-m.html,eutypeterpene-m.html
 SUOBVRUNPIKYHC-DOKDZLDGSA-N,shared,streptoglutarimide-i.html,streptoglutarimide-i.html
@@ -884,7 +912,7 @@ SXSLHHHASKFGQM-UIOOFZCWSA-N,shared,leptosphaerin-j.html,leptosphaerin-j.html
 SYJMTTDAMXRJRO-ZWKOTPCHSA-N,shared,pseudonocardian-a.html,pseudonocardian-a.html
 SYXZMNNRTIHJKB-UHFFFAOYSA-N,shared,1-2-3-4-tetrahydro-2-methyl-3-methylene-1-4-dioxopyrazino-1-2-a-indole.html,1-2-3-4-tetrahydro-2-methyl-3-methylene-1-4-dioxopyrazino-1-2-a-indole.html
 SZINUGQCTHLQAZ-DQYPLSBCSA-N,shared,cyclopiazonic-acid.html,cyclopiazonic-acid.html
-TWDJYVWGSNBLOX-UHFFFAOYSA-N,shared,n-methyl-nortopsentin-b.html,n-methyl-nortopsentin-b.html
+TWDJYVWGSNBLOX-UHFFFAOYSA-N,paper_only,n-methyl-nortopsentin-b.html,
 TWQNCGDOHUNFFU-UHFFFAOYSA-N,shared,pinselin.html,pinselin.html
 TXMBQGMCVSFAJD-PSLIRLAXSA-N,shared,streptoglutarimide-b.html,streptoglutarimide-b.html
 TXMBQGMCVSFAJD-RFAUZJTJSA-N,shared,streptoglutarimide-a.html,streptoglutarimide-a.html
@@ -897,11 +925,12 @@ UBRWQSQZRBKSND-HHHUMZEGSA-N,shared,eutyperemophilane-e.html,eutyperemophilane-e.
 UBYOEDLUKKPPPN-UHFFFAOYSA-N,shared,sydowinin-a.html,sydowinin-a.html
 UDSNHAFRPXZJPI-FNORWQNLSA-N,shared,aspergillusether-f.html,aspergillusether-f.html
 UEGKCDRWQOATED-SSDOTTSWSA-N,shared,peniciphenalenin-d.html,peniciphenalenin-d.html
+UEKXJNKCCNIVGO-PIHFFYBVSA-N,current_only,,3-acetoxy-agathic-acid.html
 UEUSMICBGBJADX-UHFFFAOYSA-N,shared,emodin-3-o-sulphate.html,emodin-3-o-sulphate.html
 UGABGIYGZCFLIE-UHFFFAOYSA-N,shared,nocahypyrone-g.html,nocahypyrone-g.html
 UGFILLIGHGZLHE-UHFFFAOYSA-N,shared,34-dihydroxyphenylacetic-acid-methyl-ester.html,34-dihydroxyphenylacetic-acid-methyl-ester.html
 UGXLTDJSORIITQ-QTJDKHMESA-N,shared,roquefortine-f.html,roquefortine-f.html
-UINDYEKBRZRPSX-QPLMFNHESA-N,shared,demethylincisterol-a3.html,demethylincisterol-a3.html
+UINDYEKBRZRPSX-QPLMFNHESA-N,paper_only,demethylincisterol-a3.html,
 UJORNCQXCUJGMA-BQQYPSOVSA-N,shared,paecilin-c.html,paecilin-c.html
 UKJAZXMIBLBJBV-PBBUCACYSA-N,shared,asperalacid-b.html,asperalacid-b.html
 UKNHZXLJQCGHCB-AGORRFKSSA-N,shared,eutypeterpene-a.html,eutypeterpene-a.html
@@ -910,6 +939,7 @@ UKSYTKLXXKYZMC-SNVBAGLBSA-N,shared,cladosporol-h.html,cladosporol-h.html
 ULDXJEZSBHJNBZ-BNJSVDCOSA-N,shared,penicyclone-d.html,penicyclone-d.html
 ULPPOZLZRYHEOH-SVLDSPCQSA-N,shared,7-methoxy-7-hydroxyepicoccin-g.html,7-methoxy-7-hydroxyepicoccin-g.html
 UNXHWFMMPAWVPI-ZXZARUISSA-N,shared,erythrol-eythrol.html,erythrol-eythrol.html
+UOBOWSHNMYJJFQ-JCGIZDLHSA-N,current_only,,brevianamide-p.html
 UOWSTUZKQCORDT-UHFFFAOYSA-N,shared,6-8-di-o-methylaverufin.html,6-8-di-o-methylaverufin.html
 UPBGFFSUJLZEHG-IDAYJQGRSA-N,shared,arthpyrone-k.html,arthpyrone-k.html
 UPCNPDMZBMIOTM-UHFFFAOYSA-N,shared,5-6-dihydroxy-2-3-6-trimethylcyclohex-2-enone.html,5-6-dihydroxy-2-3-6-trimethylcyclohex-2-enone.html
@@ -950,6 +980,7 @@ VJFJLZJZRYKHIS-RJFHMIALSA-N,shared,penicitrinol-l.html,penicitrinol-l.html
 VJXHTAZAWHMKML-DVKDBIPTSA-N,shared,flavimycin-a.html,flavimycin-a.html
 VKPHFVAPGSILPE-UHFFFAOYSA-N,shared,1-2-2-tri1h-indol-3-ylethanone.html,1-2-2-tri1h-indol-3-ylethanone.html
 VKPZDFHENPOQAL-BCQZVRRWSA-N,shared,penijanacorane-c.html,penijanacorane-c.html
+VLGGZZAMULIVBB-UHFFFAOYSA-N,current_only,,2-2-dioxidothiolutin.html
 VLLSKMDBWJJQDE-VBKFSLOCSA-N,shared,brevianamide-k.html,brevianamide-k.html
 VMRNXWXXUDWZEX-UHFFFAOYSA-N,shared,quinolonimide.html,quinolonimide.html
 VMTRONAGVWJCNB-UHFFFAOYSA-N,shared,dehydrocitreaglycon-a.html,dehydrocitreaglycon-a.html
@@ -985,6 +1016,7 @@ VXOZCESVZIRHCJ-KGHQQZOUSA-N,shared,ergosterol-peroxide.html,ergosterol-peroxide.
 VXSPWGWNHZICJF-UHFFFAOYSA-N,shared,3-3-dihydroxyterphyllin.html,3-3-dihydroxyterphyllin.html
 VXWHYQLJXLMKDT-WRFANHODSA-N,shared,6-acetylbis-methylthio-gliotoxin.html,6-acetylbis-methylthio-gliotoxin.html
 VZWRSZHZOZCVLT-SJNCAWHOSA-N,shared,asperpentenone-a.html,asperpentenone-a.html
+WBLLKARSUJSBRO-BHQYYOEOSA-N,current_only,,3-deacetylcitreohybridonol.html
 WBVRKDUUNZBZET-XQLPTFJDSA-N,shared,trichoacorenol.html,trichoacorenol.html
 WDLPIOMVJYAOJS-HNNXBMFYSA-N,shared,aurantiomoate-c.html,aurantiomoate-c.html
 WEGJVZIRVIPNFO-GFNHIPTJSA-N,shared,andrastone-h.html,andrastone-h.html
@@ -1034,6 +1066,7 @@ XAVWWBQJIQTIEU-IOJJLOCKSA-N,shared,6-methoxy-5-6-dihydropenicillic-acid.html,6-m
 XBBNBUPSGMLEFL-OBHNUHODSA-N,shared,cladosporium-a.html,cladosporium-a.html
 XDRDZGUQBNNXLG-SQNVWISRSA-N,shared,cochliodone-a.html,cochliodone-a.html
 XDYSSWKOELKWEX-UHFFFAOYSA-N,shared,spiromastol-c.html,spiromastol-c.html
+XEBNYZYYHZZSJR-IIWQDEIUSA-N,current_only,,chaetoviridin-e.html
 XEQDVQKKHOQZEP-WAYWQWQTSA-N,shared,nornidulin.html,nornidulin.html
 XFJDSTCMKMTALZ-URCVHWMISA-N,shared,chaetomugilin-c.html,chaetomugilin-c.html
 XFLQCMDKBYZBJL-XFDICZTPSA-N,shared,arthpyrone-a.html,arthpyrone-a.html
@@ -1063,6 +1096,7 @@ XTCYRCHTWCDLNA-NJBNBRFASA-N,shared,filipin-xiii.html,filipin-xiii.html
 XUDUAVCJVBKBTK-ZGKBOVNRSA-N,shared,penigrisacid-a.html,penigrisacid-a.html
 XUXHNJWIJGOUOI-UHFFFAOYSA-N,shared,amycolachromone-d.html,amycolachromone-d.html
 XWENKFHGXXDYEW-DEYYWGMASA-N,shared,solitumine-a.html,solitumine-a.html
+XXDIJWSZFWZBRM-CKRZXURPSA-N,current_only,,macrolactin-a.html
 XXOAAIICAJZIEC-NEXMIYJRSA-N,shared,penicacid-g.html,penicacid-g.html
 XXOAAIICAJZIEC-WEVVVXLNSA-N,shared,penicacid-m.html,penicacid-m.html
 XXSCONYSQQLHTH-UHFFFAOYSA-N,shared,9-fluorenylmethanol.html,9-fluorenylmethanol.html
@@ -1074,7 +1108,9 @@ XZEGVGFUZLXOSR-UHFFFAOYSA-N,shared,peniginseng-a.html,peniginseng-a.html
 XZLBPDATALUSKV-JXCNXSDQSA-N,shared,palitantin-d.html,palitantin-d.html
 XZQLXNCJYTUBJX-UHFFFAOYSA-N,shared,methyl-6-8-dihydroxy-3-methyl-9-oxo-9h-xanthene-1-carboxylate.html,methyl-6-8-dihydroxy-3-methyl-9-oxo-9h-xanthene-1-carboxylate.html
 YAWNSRYIMWDPML-CRVIIKDDSA-N,shared,filipin-xiv.html,filipin-xiv.html
+YCWBTRJVYADFLQ-ATANMQQVSA-N,current_only,,stephacidin-a.html
 YCWBTRJVYADFLQ-LROUJFHJSA-N,shared,6-epi-stephacidin-a.html,6-epi-stephacidin-a.html
+YDNPKKWKDVMZTR-UHFFFAOYSA-O,current_only,,makaluvamine-g.html
 YDQWDHRMZQUTBA-UHFFFAOYSA-N,shared,aloe-emodin.html,aloe-emodin.html
 YDWSHJNXZLIYTH-NWANDNLSSA-N,shared,hawatide-b.html,hawatide-b.html
 YEKIIDIQOZQXAX-UHFFFAOYSA-N,shared,methyl-8-hydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylate.html,methyl-8-hydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylate.html
@@ -1117,11 +1153,13 @@ YWODZHGUJIDJFE-RUUDMYEHSA-N,shared,eutypellazine-h.html,eutypellazine-h.html
 YWUROUQKOJZPEJ-ZPLCETTNSA-N,shared,penicitrinol-b.html,penicitrinol-b.html
 YXGYLAFBQAWMQZ-MSKPVIIZSA-N,shared,lithocarpin-c.html,lithocarpin-c.html
 YXRBQVAVLKAVHC-RVCQPLKKSA-N,shared,neocucurbin-a.html,neocucurbin-a.html
+YXZXEJILJDMAHN-SRJMBQCHSA-N,current_only,,anthracimycin-b.html
 YYGKTYBUZBFNLM-VYKYXBFOSA-N,shared,andrastone-f.html,andrastone-f.html
 YYIBYYRHUIGQHG-UHFFFAOYSA-N,shared,7-8-dihydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylic-acid-methyl-ester.html,7-8-dihydroxy-6-methyl-9-oxo-9h-xanthene-1-carboxylic-acid-methyl-ester.html
 YYVUTTJWDVICKP-UHFFFAOYSA-N,shared,tenellone-e.html,tenellone-e.html
 YZCRACGZKLIGLZ-DTWKUNHWSA-N,shared,methylenolactocin.html,methylenolactocin.html
 YZRMQCFQSYXWHZ-UHFFFAOYSA-N,shared,variecoxanthone-a.html,variecoxanthone-a.html
+ZABQSGODQUEBOA-DFSAPTQSSA-N,current_only,,xerucitrinin-c.html
 ZAIGHFQKDSUUHZ-LLVKDONJSA-N,shared,spiromastol-h.html,spiromastol-h.html
 ZBVSQEYSJDLSLO-PLTLZWSJSA-N,shared,arthpyrone-f.html,arthpyrone-f.html
 ZBWJGCYJNCJUFS-DAESXHAQSA-N,shared,emerixanthone-a.html,emerixanthone-a.html
@@ -1159,10 +1197,12 @@ ZPFTUJZLXSKBKE-NZDFSFLRSA-N,shared,alternapyrone.html,alternapyrone.html
 ZPHXTMPQGLUTOC-MOUXYMJCSA-N,shared,eutyperemophilane-l.html,eutyperemophilane-l.html
 ZPPIKBUIYSSQEH-WEVVVXLNSA-N,shared,unguinol.html,unguinol.html
 ZPTMKNVJQZMLNE-SSQYTKQRSA-N,shared,notoamide-d.html,notoamide-d.html
+ZPXRQFLATDNYSS-BJMVGYQFSA-N,current_only,,methyl-mycophenolate.html
 ZQWRYWUCSVPDSS-IDGOBNRISA-N,shared,pyrrospirone-c.html,pyrrospirone-c.html
 ZQWRYWUCSVPDSS-LYERDLQISA-N,shared,pyrrospirone-d.html,pyrrospirone-d.html
 ZRAYKMVOPKZVJH-OMJKTTIHSA-N,shared,fragilisinin-a.html,fragilisinin-a.html
 ZRPOATUIOVJYPH-UHFFFAOYSA-N,shared,5-hydroxy-7-methoxy-4-methylphthalide.html,5-hydroxy-7-methoxy-4-methylphthalide.html
+ZRWPUFFVAOMMNM-UHFFFAOYSA-N,current_only,,patulin.html
 ZTSUDJMXSHALSI-CQSZACIVSA-N,shared,anthoteibinene-a.html,anthoteibinene-a.html
 ZUFDCHGWVZKBOX-GFCCVEGCSA-N,shared,anthoteibinene-k.html,anthoteibinene-k.html
 ZUPRRHRTQPTZQO-UHFFFAOYSA-N,shared,arecine.html,arecine.html
@@ -1176,5 +1216,6 @@ ZYCNQWOKCMJKEZ-QMMMGPOBSA-N,shared,2-s-7-hydroxy-2-2-hydroxypropyl-5-methylchrom
 ZYENQXOKBJDPNM-BVZALQNUSA-N,shared,emerixanthone-c.html,emerixanthone-c.html
 ZYMUEYFIGPUYNT-UHFFFAOYSA-N,shared,tenellone-g.html,tenellone-g.html
 ZYQGZNMJYUPXGP-DRCCQNBZSA-N,shared,brevianamide-c.html,brevianamide-c.html
+ZYUVGYBAPZYKSA-XPUUQOCRSA-N,current_only,,phenol-a.html
 ZZBAYTIZIYXRDF-UHFFFAOYSA-N,shared,amycolachromone-c.html,amycolachromone-c.html
 ZZVXIFFKFZDICX-UHFFFAOYSA-N,shared,talarominine-a.html,talarominine-a.html

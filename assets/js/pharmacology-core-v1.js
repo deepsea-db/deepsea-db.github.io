@@ -9,7 +9,7 @@ const num=v=>typeof v==='number'&&Number.isFinite(v)?v:(typeof v==='string'&&/^[
 function unitInfo(v){
  const u=clean(v).replace(/[µμ]/g,'u').replace(/\s/g,'');
  const units={M:['molar',1e6,'uM'],mM:['molar',1e3,'uM'],uM:['molar',1,'uM'],nM:['molar',1e-3,'uM'],pM:['molar',1e-6,'uM'],'mg/mL':['mass',1e3,'ug/mL'],'ug/mL':['mass',1,'ug/mL'],'ng/mL':['mass',1e-3,'ug/mL'],'mg/L':['mass',1,'ug/mL'],'ug/L':['mass',1e-3,'ug/mL'],'%':['percent',1,'%']};
- const x=units[u];return x?{family:x[0],factor:x[1],unit:x[2],original:u}:null;
+ const aliases={"umol/L":"uM","umol·L−1":"uM","umol·L-1":"uM","umolL−1":"uM","umolL-1":"uM","mmol/L":"mM","mmol·L−1":"mM","mmol·L-1":"mM","mmolL−1":"mM","mmolL-1":"mM"}; const x=units[aliases[u]||u];return x?{family:x[0],factor:x[1],unit:x[2],original:u}:null;
 }
 function parseCSV(text){
  text=String(text).replace(/^\uFEFF/,'');if(text.length>5e6)throw Error('Input exceeds 5 MB.');

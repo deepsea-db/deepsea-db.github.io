@@ -1,5 +1,9 @@
 /* One UI for current local computation and clearly labelled static releases. */
 (function(){'use strict';
+if(location.protocol==='file:'&&document.querySelector('#ra-status')){
+ const target=new URL('http://127.0.0.1:9371/pages/research-analysis.html');target.search=location.search;target.hash=location.hash;
+ location.replace(target.href);return;
+}
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=x=>typeof x==='number'?Number(x.toFixed(3)).toLocaleString('en-US'): '—';let state,live=false,apiConnected=false,selected=[],limit=100,queryOptions=new Map();
 async function api(path){const response=await fetch('../api/analysis/'+path,{cache:'no-store'});if(!response.ok){const e=Error('The current calculation could not be completed.');e.status=response.status;throw e}return response.json()}

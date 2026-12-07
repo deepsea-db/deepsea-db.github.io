@@ -1,17 +1,17 @@
 {
   "version": "core-research-cases-20261106.1",
-  "generation": "3d01c5a0f2a1faa29423fda588eea40f52bbdf646aaafd60ed086e6cef8cc8f6",
-  "source_sha256": "33a2d1a59a99d64d0c02220073afc6460280a3c988b06f086fa38ae3e1983432",
-  "admitted_evidence_sha256": "605aca4e78f31c300605c1eb5465aa2452708b50d2de02801b3fb1f41bb926aa",
+  "generation": "ec872b4c7258e46ab07fd72c791b511bfbc68719423505c3ee6f67a7977cfafc",
+  "source_sha256": "0094f38e6905c6e83e9a83f8301cd9aaef4c3be5e6faa2fc54d0729a90539454",
+  "admitted_evidence_sha256": "dedbf4b5087caa41bfee92417f031f093cd734490253a48d96515f011f8b65cd",
   "taxonomy": {
     "Actinomycetes": {
-      "source_count": 38,
-      "compound_count": 114,
+      "source_count": 36,
+      "compound_count": 115,
       "route": "7-Source-Taxa/bacteria-class-actinomycetes-ca1db147.html"
     },
     "Streptomyces": {
-      "source_count": 23,
-      "compound_count": 65,
+      "source_count": 21,
+      "compound_count": 66,
       "route": "7-Source-Taxa/bacteria-genus-streptomyces-bdef82d4.html"
     }
   },
@@ -44,7 +44,7 @@
       "question": "Which reported microbial sources connect to a compound with a traceable nanomolar cellular result?",
       "source_name": "Streptomyces caelestis AW9-9C",
       "sampling": "Red Sea coastal waters near Jeddah, Saudi Arabia; sampling depth not reported.",
-      "scope_note": "Related marine extension. This case does not establish deep-sea provenance. The ambiguous printed coordinates remain withheld.",
+      "scope_note": "Related marine extension. This case does not establish deep-sea provenance. The ambiguous printed coordinates remain withheld. The two compounds are identified at the relative-configuration level. The recorded HeLa assays belong to their respective epsilon samples; this walkthrough makes no absolute stereochemistry claim.",
       "compounds": [
         "citreamicin-epsilon-a.html",
         "citreamicin-epsilon-b.html"
@@ -127,6 +127,60 @@
           "locator": "PDF p2 collection; p3 methods; p4 Table 1 and Figure 3"
         }
       ],
+      "structure_scope_holds": {
+        "citreamicin-epsilon-a.html": [
+          {
+            "store": "formal",
+            "field": "structure_usable_for_verified_analysis",
+            "value": false
+          },
+          {
+            "store": "formal",
+            "field": "acceptance_property_audit.blocked_reasons",
+            "value": [
+              "primary_source_relative_configuration_only"
+            ]
+          },
+          {
+            "store": "working",
+            "field": "structure_usable_for_verified_analysis",
+            "value": false
+          },
+          {
+            "store": "working",
+            "field": "acceptance_property_audit.blocked_reasons",
+            "value": [
+              "primary_source_relative_configuration_only"
+            ]
+          }
+        ],
+        "citreamicin-epsilon-b.html": [
+          {
+            "store": "formal",
+            "field": "structure_usable_for_verified_analysis",
+            "value": false
+          },
+          {
+            "store": "formal",
+            "field": "acceptance_property_audit.blocked_reasons",
+            "value": [
+              "primary_source_relative_configuration_only"
+            ]
+          },
+          {
+            "store": "working",
+            "field": "structure_usable_for_verified_analysis",
+            "value": false
+          },
+          {
+            "store": "working",
+            "field": "acceptance_property_audit.blocked_reasons",
+            "value": [
+              "primary_source_relative_configuration_only"
+            ]
+          }
+        ]
+      },
       "source_profile_id": "src-4f3d89dd3c12daa41c1f41b4"
     },
     {

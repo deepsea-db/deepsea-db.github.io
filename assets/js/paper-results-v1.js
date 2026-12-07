@@ -1,5 +1,6 @@
 /* Extend the existing reproducibility tab; one registry and no new hub page. */
 (function(){'use strict';
+if(location.protocol==='file:')return; // The analysis entry opens the matching local-service page.
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 if(!$('#paper-results'))return;
 let index,entry,table,limit=100,epoch=0;const cache=new Map();

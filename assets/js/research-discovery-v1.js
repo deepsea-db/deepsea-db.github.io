@@ -1,5 +1,6 @@
 /* Extend the existing three research tasks; all source/version guards stay active. */
 (function(){'use strict';
+if(location.protocol==='file:')return; // The analysis entry opens the matching local-service page.
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let state,index,evidence,filtered=[],comparison,region=null,pairA=null,pairB=null,pairEpoch=0,compareEpoch=0,validation;
 const fmt=v=>typeof v==='number'?Number(v.toFixed(5)).toLocaleString('en-US'):'—';

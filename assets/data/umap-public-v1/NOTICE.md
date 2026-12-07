@@ -6,6 +6,6 @@ LOTUS: CC0; Rutz et al., eLife 11:e70780, https://doi.org/10.7554/eLife.70780 . 
 
 SymMap-mapped denotes the frozen, resolved collection membership used for this computational comparison; source tables and protected descriptions are not redistributed. SymMap: https://doi.org/10.1093/nar/gky1021 . Exact depiction graphs are sourced from admitted DeepSea records, compatible LOTUS/COCONUT/DrugCentral sources, or PubChem computed standardized structures with recorded graph checks. Five analyzed alternative tautomers/protomers are explicitly labelled. PubChem citation guidelines: https://pubchem.ncbi.nlm.nih.gov/citations.html . No contributor annotations or source images are copied.
 
-RDKit.js 2026.09.3: BSD 3-Clause; vendor license included. Four browser stereochemical roundtrip differences use native RDKit SVG depictions preserving the exact analyzed graphs. All other 11,818 graphs passed native roundtrip checks.
+RDKit.js 2026.09.3: BSD 3-Clause; vendor license included. Native SVG fallback depictions preserve graph identity wherever browser roundtrip verification requires a fallback.
 
 Only the current accepted 31 three-dimensional runs are included. Larger raw vectors, models, cached distance matrices, historical projections and local review materials are excluded. Arbitrary new-input fitting runs through the research engine; browser exploration, top-10 queries and SMILES drawing require no backend.
