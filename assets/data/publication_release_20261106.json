@@ -1,7 +1,7 @@
 {
   "site_name": "Resource Compendium of Deepsea Bioresources (RCDB)",
   "release": "core-d900d543ef16",
-  "generation": "ed3001342a22356cdd70404bf56e635616a7296a748c9586d0808c92f87e9a22",
+  "generation": "6b6ca2d94b12edfad084198d5aa3658872cdda1eff8038b168b65cb9bdf70fb0",
   "threshold_m": 200,
   "reference": "https://oceanexplorer.noaa.gov/ocean-fact/deep-ocean/",
   "groups": {
@@ -38,7 +38,7 @@
   "grain": "Compound records; source profiles are not unique authenticated strains; location labels are not sampling events.",
   "public_https_verified": false,
   "data_license": "No blanket redistribution license is granted by this local release. Consult original publications and dataset terms.",
-  "citation": "Resource Compendium of Deepsea Bioresources (RCDB). Local release core-d900d543ef16. Generation ed3001342a22356cdd70404bf56e635616a7296a748c9586d0808c92f87e9a22. Public access URL pending deployment.",
+  "citation": "Resource Compendium of Deepsea Bioresources (RCDB). Local release core-d900d543ef16. Generation 6b6ca2d94b12edfad084198d5aa3658872cdda1eff8038b168b65cb9bdf70fb0. Public access URL pending deployment.",
   "target_evidence": {
     "primary_assay_rows": 130,
     "restricted_or_unreviewed_rows": 160,

@@ -6,5 +6,5 @@ Open [the database home page](index.html) to browse the compound records, eviden
 The [research snapshot](pages/chemical-space.html) is from 2026-12-07.
 Third-party materials retain their [published terms](assets/data/umap-public-v1/NOTICE.md).
 
-Core generation: `ed3001342a22356cdd70404bf56e635616a7296a748c9586d0808c92f87e9a22`
+Core generation: `6b6ca2d94b12edfad084198d5aa3658872cdda1eff8038b168b65cb9bdf70fb0`
 Research snapshot generation: `ec872b4c7258e46ab07fd72c791b511bfbc68719423505c3ee6f67a7977cfafc`
