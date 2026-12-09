@@ -1,30 +1,30 @@
 {
-  "release": "2026-12-01.1",
-  "generation": "ec872b4c7258e46ab07fd72c791b511bfbc68719423505c3ee6f67a7977cfafc",
+  "release": "core-d900d543ef16",
+  "generation": "137b25fe7da4c88b77f77071e8f764fb18dc677096e388cd7737df09402cf74b",
   "threshold_m": 200,
   "reference": "https://oceanexplorer.noaa.gov/ocean-fact/deep-ocean/",
   "groups": {
-    "related_marine_or_RCDB_extension": 385,
-    "depth_qualified_deep_sea_subset": 846
+    "related_marine_or_RCDB_extension": 383,
+    "depth_qualified_deep_sea_subset": 858
   },
   "metrics": {
-    "archive_records": 1231,
-    "public_records": 1231,
+    "archive_records": 1241,
+    "public_records": 1241,
     "withheld_records": 0,
-    "supported_records": 1231,
+    "supported_records": 1241,
     "scope_pending_records": 0,
     "center_records": 73,
-    "display_activity_records": 5569,
-    "admitted_activity_rows": 5568,
-    "source_entries": 272,
+    "display_activity_records": 5575,
+    "admitted_activity_rows": 5565,
+    "source_entries": 284,
     "target_annotation_nodes": 174,
-    "assay_system_labels": 1060,
+    "assay_system_labels": 1064,
     "chemotype_labels": 10,
-    "reference_catalog_records": 508,
-    "reported_coordinate_occurrences": 475,
-    "structure_restricted_records": 35,
-    "source_recorded_labels": 282,
-    "source_observations": 1425
+    "reference_catalog_records": 522,
+    "reported_coordinate_occurrences": 520,
+    "structure_restricted_records": 77,
+    "source_recorded_labels": 294,
+    "source_observations": 1456
   },
   "display_bins_m": {
     "Shallow": "<200",
@@ -37,11 +37,14 @@
   "grain": "Compound records; source profiles are not unique authenticated strains; location labels are not sampling events.",
   "public_https_verified": false,
   "data_license": "No blanket redistribution license is granted by this local release. Consult original publications and dataset terms.",
-  "citation": "Deepsea Compound Database. Local release 2026-12-01.1. Generation ec872b4c7258e46ab07fd72c791b511bfbc68719423505c3ee6f67a7977cfafc. Public access URL pending deployment.",
+  "citation": "Deepsea Compound Database. Local release core-d900d543ef16. Generation 137b25fe7da4c88b77f77071e8f764fb18dc677096e388cd7737df09402cf74b. Public access URL pending deployment.",
   "target_evidence": {
     "primary_assay_rows": 130,
     "restricted_or_unreviewed_rows": 160,
     "direct_binding_rows": 5,
     "scope": "Annotation rows; direct binding requires a separately reviewed primary assay. Functional and negative screens do not imply direct binding."
-  }
+  },
+  "source_database_sha256": "d900d543ef16debe2c7957fdf51889c339736f36312c87fa03b7fc4566e3a623",
+  "scope": "core",
+  "research_snapshots": "independent_versions"
 }

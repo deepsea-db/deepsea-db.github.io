@@ -260,7 +260,7 @@ async function ensureEvidenceTools(){
   $('evidence-loading').hidden=false;$('retry-evidence').hidden=true;
   evidenceLoad=(async()=>{
     try{
-      await Promise.all(['assets/data/pharmacology_evidence_v1.js','assets/examples/pharmacology-example.js','assets/js/pharmacology-core-v1.js','assets/data/pharmacology_sync_v1.js','assets/data/activity-table-metadata-v1.js'].map(loadEvidenceScript));
+      await Promise.all(['assets/data/research-snapshot-pharmacology_evidence_v1.js','assets/examples/pharmacology-example.js','assets/js/research-snapshot-pharmacology-core-v1.js','assets/data/research-snapshot-pharmacology_sync_v1.js','assets/data/activity-table-metadata-v1.js'].map(loadEvidenceScript));
       await loadEvidenceScript('assets/js/activity-result-display-v1.js');
       await loadEvidenceScript('assets/js/research-evidence-panel-v4.js');
       if(!window.ResearchEvidence)throw Error($('app-error').textContent||'Evidence tools did not initialize.');
@@ -373,7 +373,7 @@ async function ensureReferenceCoverage(){
     const q=new URLSearchParams(location.search);coverageReference=q.get('coverage_reference')||q.get('reference')||'';
     if(localService){coverageCatalog=catalog;coverageSource='local';}
     else{
-      if(!window.RESEARCH_REFERENCE_COVERAGE||!window.PHARMACOLOGY_SYNC)await Promise.all(['assets/data/research_reference_coverage_v1.js','assets/data/pharmacology_sync_v1.js'].map(loadEvidenceScript));
+      if(!window.RESEARCH_REFERENCE_COVERAGE||!window.PHARMACOLOGY_SYNC)await Promise.all(['assets/data/research_reference_coverage_v1.js','assets/data/research-snapshot-pharmacology_sync_v1.js'].map(loadEvidenceScript));
       coverageSnapshot=window.RESEARCH_REFERENCE_COVERAGE;const sync=window.PHARMACOLOGY_SYNC;
       if(!coverageSnapshot||sync?.status!=='ready'||sync.generation_id!==coverageSnapshot.pharmacology_generation_id)throw Error('Saved reference results need to be refreshed for the current database. Open the local service to rebuild them.');
       coverageCatalog=coverageSnapshot.compounds.map(c=>c.compound);fillReferenceOptions(coverageSnapshot.profiles);coverageSource='saved';
@@ -413,7 +413,7 @@ async function ensureSavedComparison(){
   $('compare-state').hidden=false;$('compare-state').textContent='Loading saved compound records…';$('retry-compare').hidden=true;
   for(const side of ['a','b'])$('compound-'+side).disabled=true;
   savedCompareLoad=(async()=>{try{
-    if(!window.SavedComparison||!window.RESEARCH_COMPARISON_SNAPSHOT||!window.PHARMACOLOGY_SYNC)await Promise.all(['assets/js/saved-comparison-v1.js','assets/data/research_comparison_snapshot_v1.js','assets/data/pharmacology_sync_v1.js'].map(loadEvidenceScript));
+    if(!window.SavedComparison||!window.RESEARCH_COMPARISON_SNAPSHOT||!window.PHARMACOLOGY_SYNC)await Promise.all(['assets/js/saved-comparison-v1.js','assets/data/research_comparison_snapshot_v1.js','assets/data/research-snapshot-pharmacology_sync_v1.js'].map(loadEvidenceScript));
     const saved=window.RESEARCH_COMPARISON_SNAPSHOT,sync=window.PHARMACOLOGY_SYNC;
     if(!saved||sync?.status!=='ready'||sync.generation_id!==saved.pharmacology_generation_id)throw Error('Saved comparison records need to be refreshed for the current database.');
     window.SavedComparison.init(saved,loadEvidenceScript);
