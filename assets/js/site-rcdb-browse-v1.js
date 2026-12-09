@@ -28,7 +28,7 @@
  }
  function render(){
   const selected=select(items,v,allSources,{q:search.value,chemicalClass:chemicalClass.value,source:source.value,evidence,sort:sort.value}),pages=Math.ceil(selected.length/size);page=Math.max(0,Math.min(page,Math.max(0,pages-1)));
-  $('rcdb-browse-grid').innerHTML=selected.slice(page*size,(page+1)*size).map(card).join('')||'<p class="site-empty">No RCDB members match. Try another name or source, or reset the filters.</p>';
+  $('rcdb-browse-grid').innerHTML=selected.slice(page*size,(page+1)*size).map(card).join('')||'<p class="site-empty">No compounds in the center’s collection match. Try another name or source, or reset the filters.</p>';
   $('rcdb-browse-count').textContent='Showing '+fmt(selected.length?page*size+1:0)+'–'+fmt(Math.min((page+1)*size,selected.length))+' of '+fmt(selected.length)+' '+(selected.length===1?'member':'members');
   for(const suffix of ['','-top']){$('rcdb-browse-page'+suffix).textContent='Page '+(pages?page+1:0)+' of '+pages;$('rcdb-browse-prev'+suffix).disabled=page===0;$('rcdb-browse-next'+suffix).disabled=page+1>=pages;}
   choices.querySelectorAll('[data-rcdb-choice]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.rcdbChoice===evidence));b.querySelector('span').textContent=fmt(select(items,v,allSources,{evidence:b.dataset.rcdbChoice}).length);});

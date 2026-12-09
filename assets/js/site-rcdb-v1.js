@@ -15,7 +15,7 @@
  const N=value=>window.ActivityResultDisplay.notationHTML(value);
  const params=new URLSearchParams(location.search),members=d.members.map(fn=>by.get(fn)).sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true})),groups=Object.entries(d.scaffold_members).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'en')),size=20;
  const search=$('rcdb-search'),compound=$('rcdb-compound'),scaffold=$('rcdb-scaffold');let page=Math.max(0,(Number(params.get('page'))||1)-1),filtered=[];
- compound.innerHTML='<option value="">All RCDB members</option>'+members.map(c=>'<option value="'+E(c.file)+'">'+E(c.name)+'</option>').join('');
+ compound.innerHTML='<option value="">All compounds in the center’s collection</option>'+members.map(c=>'<option value="'+E(c.file)+'">'+E(c.name)+'</option>').join('');
  scaffold.innerHTML='<option value="">All eligible groups & ungrouped members</option>'+groups.map(([id,ids])=>'<option value="'+E(id)+'">Scaffold '+E(id.replace(/^s/,''))+' ('+ids.length+' '+(ids.length===1?'member':'members')+')</option>').join('');
  search.value=params.get('q')||'';if(d.members.includes(params.get('compound')))compound.value=params.get('compound');if(d.scaffold_members[params.get('scaffold')])scaffold.value=params.get('scaffold');
  $('rcdb-metrics').innerHTML=[[d.members.length,'member compounds'],[d.activities.length,'admitted evidence rows'],[d.scaffold_count,'eligible stored scaffold groups']].map(([n,label])=>'<div><strong>'+fmt(n)+'</strong><span>'+label+'</span></div>').join('');

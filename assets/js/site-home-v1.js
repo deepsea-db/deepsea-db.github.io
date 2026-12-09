@@ -50,11 +50,11 @@ var DEPTH_ORDER = ['Shallow','Slope','Deep','Hadal','Unknown'];
 // ── Render stat cards ──
 function renderStats(){
   var stats = [
-    {n:INV.total_compounds, metric:'public_records', en:'💊 Compounds', cn:'化合物', title:'Public compound records.', link:'pages/browse-compounds.html'},
+    {n:INV.total_compounds, metric:'public_records', en:'🧪 Compounds', cn:'化合物', title:'Public compound records.', link:'pages/browse-compounds.html'},
     {n:INV.unique_strains, metric:'source_entries', en:'🧫 Biological Sources', cn:'生物来源', title:'Biological source profiles, including microbial strains and other recorded sources.', link:'pages/browse-strains.html'},
     {n:INV.target_annotation_nodes, metric:'target_annotation_nodes', en:'🎯 Target Annotations', cn:'靶标注释', title:'Distinct recorded target names or descriptions; this is not a count of verified drug targets.', link:'pages/browse-targets.html'},
     {n:INV.total_phenotype_entries, metric:'display_activity_records', en:'📊 Bioactivity Records', cn:'活性记录', title:window.DeepSeaSite.metrics.display_activity_records.toLocaleString('en-US')+' activity records displayed on public compound pages; '+window.DeepSeaSite.metrics.admitted_activity_rows.toLocaleString('en-US')+' evidence rows admitted to the pharmacology workbench.', link:'pages/browse-phenotypes.html'},
-    {n:INV.unique_chemotypes, metric:'chemotype_labels', en:'🧪 Chemical Classes', cn:'化学分类', title:'Distinct recorded chemical classes.', link:'pages/browse-chemotypes.html'},
+    {n:INV.unique_chemotypes, metric:'chemotype_labels', en:'🗂️ Chemical Classes', cn:'化学分类', title:'Distinct recorded chemical classes.', link:'pages/browse-chemotypes.html'},
     {n:INV.unique_references, metric:'reference_catalog_records', en:'📚 References', cn:'参考文献', title:'Reference catalog entries.', link:'pages/browse-references.html'}
   ];
   var h='';

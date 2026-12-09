@@ -640,3 +640,5 @@ body[data-site-view="target"] .target-method{font-size:13px;line-height:1.65;col
 body[data-site-view="target"] .target-method>summary{cursor:pointer;color:#386c90}
 body[data-site-view="target"] .target-filter-note>button,body[data-site-view="system"] .assay-filter-note>button,body[data-site-view="reference"] .reference-filter-note>button{margin-left:auto}
 @media(max-width:760px){body[data-site-view="target"] .target-distributions{grid-template-columns:minmax(0,1fr)}body[data-site-view="target"] .target-distribution-row{grid-template-columns:minmax(0,1.5fr) minmax(40px,1fr) 32px}body[data-site-view="target"] .target-distribution-row>span:first-child{overflow-wrap:anywhere}}
+.site-sidebar nav a.institution-nav{display:flex;align-items:flex-start}.institution-nav .pv-module-nav-icon{flex:none;margin-top:.2em}.institution-nav-label{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+@media(max-width:760px){.site-sidebar nav a.institution-nav{flex:0 0 12rem}}

@@ -289,7 +289,7 @@ function showView(view,save=true){
   for(const section of document.querySelectorAll('[data-workbench-view]'))section.hidden=section.dataset.workbenchView!==view;
   for(const link of document.querySelectorAll('[data-view-button]')){link.classList.toggle('active',link.dataset.viewButton===view);if(link.dataset.viewButton===view)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');}
   const title={search:'Structure search',compare:'Compare compounds',explore:'Explore evidence',analyze:'Analyze your data',coverage:'Reference coverage'}[view];
-  $('task-title').textContent=title;$('view-heading').textContent=title;document.title=title+' · Research Workbench · Deepsea Compound Database';
+  $('task-title').textContent=title;$('view-heading').textContent=title;document.title=title+' · Research Workbench · Resource Compendium of Deepsea Bioresources (RCDB)';
   $('view-description').textContent={search:'Paste a SMILES string to find recorded structures, shared scaffolds and related chemical features.',compare:'Inspect two stored structures, their experimental results and the conditions needed for comparison.',explore:'Find original experimental results by compound, biological system and endpoint.',analyze:'Check your dataset, normalize units and inspect condition matches with stored evidence.',coverage:'Check a stored structure against the locally loaded reference versions.'}[view];
   $('error').hidden=true;$('selection-notice').hidden=view!=='compare'||!$('selection-notice').textContent;$('busy').hidden=view!=='compare'||!comparisonLoading;
   const embedded=view==='explore'||view==='analyze';$('pharmacology-panel').hidden=!embedded;
